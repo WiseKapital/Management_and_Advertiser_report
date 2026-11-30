@@ -9,7 +9,7 @@
     "days_elapsed": 30,
     "is_month_closed": true,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,25,27,30",
-    "aggregation": "Bucket 1: 28/1/220. Bucket 3: 52/2/310. Bucket 6: 80/4/480. Bucket 9: 65/3/420. Bucket 12: 132/6/728.01. Bucket 15: 50/6/890. Bucket 18: 115/15/1978. Bucket 21: 48/4/588. Bucket 24 (Nov 22-24, 3 dias): 150/9/1288. Bucket 25 (Nov 25 solo, 1 dia): 83/6/800. Bucket 27 (Nov 26-27, 2 dias): 36/4/528. Bucket 30 (Nov 28-30, 3 dias, fecha 30=date_to, mes cerrado): 51/9/1460.",
+    "aggregation": "Bucket 1: 28/1/220. Bucket 3: 52/2/310. Bucket 6: 80/4/480. Bucket 9: 65/3/420. Bucket 12: 132/6/728.01. Bucket 15: 50/6/890. Bucket 18: 115/15/1978. Bucket 21: 48/4/588. Bucket 24 (Nov 22-24, 3 dias): 150/9/1288. Bucket 25 (Nov 25 solo, 1 dia): 83/6/800. Bucket 27 (Nov 26-27, 2 dias): 36/4/528. Bucket 30 (Nov 28-30, 3 dias, fecha 30=date_to, mes cerrado): 63/10/1610.",
     "bucket_rule": "Bucket label = ultimo dia del bucket. Corte 01-30 mes cerrado: buckets 1,3,6,9,12,15,18,21,24 completos, bucket 25 completo Nov 25 solo (1 dia), bucket 27 completo Nov 26-27 (2 dias), bucket 30 completo Nov 28-30 (3 dias) fechado 2026-11-30 = date_to.",
     "teams_actual": {
       "SOCIAL": {
@@ -21,10 +21,10 @@
       },
       "MEDIA": {
         "budget": 1060,
-        "signups": 466,
-        "ftd": 43,
-        "rev": 6365,
-        "profit": 5305
+        "signups": 478,
+        "ftd": 44,
+        "rev": 6515,
+        "profit": 5455
       },
       "EMAIL": {
         "budget": 934,
@@ -35,18 +35,18 @@
       },
       "TOTAL": {
         "budget": 3091,
-        "signups": 890,
-        "ftd": 69,
-        "rev": 9690,
-        "profit": 6599
+        "signups": 902,
+        "ftd": 70,
+        "rev": 9840,
+        "profit": 6749
       }
     },
     "advertiser_totals": {
-      "signups": 917,
-      "ftd": 69,
-      "revenue": 9690.01,
+      "signups": 929,
+      "ftd": 70,
+      "revenue": 9840.01,
       "budget": 1060,
-      "profit": 8630.01
+      "profit": 8780.01
     },
     "inhouse_totals": {
       "signups": 0,
@@ -62,9 +62,9 @@
         "revenue": 0
       },
       "Sweepstake": {
-        "signups": 886,
-        "ftd": 69,
-        "revenue": 9690.01
+        "signups": 898,
+        "ftd": 70,
+        "revenue": 9840.01
       },
       "Others": {
         "signups": 0,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "V 01-30 mes cerrado: Filas 917/69/9690.01. Teams 890/69/9690, diferencia -27 signups vs filas (FTD y revenue cuadran, revenue a 0.01 por Mega Spinz). Teams delta Nov 28-30 51/9/1460 (SOCIAL +5, MEDIA +0/+8/+1260, EMAIL +46/+1/+200) vs advertisers delta 78/9/1460, gap 27 signups en Nov 28-30 sin asignar a marca, se dejan filas tal cual. Bucket 30 Nov 28-30 (3 dias): teams SOCIAL [101,5,0,0], MEDIA [0,0,8,1260], EMAIL [93,46,1,200]; advertisers B2S +1/+1/+200 (spinblitz +0/+1/+200, hellomillions +1), BASHER -1/+1/+130 (Fortuneplay +3/+1/+130, LavishLuck Sweepstakes -5, Spin Grande +1), CARDCRUSH +14, CHANCED +2 (Chanced +1, Punt +1), ESKHOL +6/+2/+380 (Real Prize 0->6/2/380), GAMETIME +32/+2/+300 (Rolling +7/+2/+300, Casinio +5, Lucky.Me +1, CardCrush +2, Pulsz SEO +6, The Boss +8, RoxyMoxy +1, LuckyBunny +2), LUCKY_BUNNY_DIRECT +3, SWEEPDREAMS +21/+3/+450 (Big Pirates 124->145). Finales: spinblitz 7/2/400, hellomillions 5/2/400, Fortuneplay 35/5/650, LavishLuck Sweepstakes 41, Spin Grande 16, cardcrush_direct 118, Chanced 59, Punt 14, Real Prize 6/2/380, Rolling 69/13/1950, Casinio 66, Lucky.Me 30, CardCrush 16, Pulsz SEO 30, The Boss 34, RoxyMoxy 15, LuckyBunny 50/1/130, luckybunny_direct 42, Big Pirates 145/10/1500. Profit columna: Casinio 704 vs 860 (error 156), LuckyBunny 120 vs 130 (error 10), suma columna profit 8464.01 = TOTAL reportado 917/69/9690/1060/8464.01. Profit correcto 8630.01 = 9690.01-1060. Inhouse 0/0/0 (Bonusclubs y Winning4Fun en TABLA 2 en 0, no en catalogo, igual que antes). teams_kpi desde imagen Team Performance."
+    "correction_note": "V 01-30 corregido: Media 466->478 (+12 signups, +1 FTD, +150 revenue) y nuevo Zonko (KIICKR) 12/1/150. Teams 902/70/9840 = 890+12, filas 929/70/9840.01. Gap 27 signups se mantiene (antes 890 vs 917, ahora 902 vs 929): teams +12 y filas +12, ambos por el mismo +12, gap sigue en Nov 28-30 sin asignar a marca, se dejan filas tal cual. FTD 70 y revenue cuadran (revenue a 0.01 por Mega Spinz). Bucket 30 Nov 28-30 ahora: teams 63/10/1610 (SOCIAL [101,5,0,0], MEDIA [0,12,9,1410] = anterior [0,0,8,1260] + [0,12,1,150], EMAIL [93,46,1,200]), advertisers 90/10/1610 (anterior 78/9/1460 + Zonko 12/1/150). Nuevo KIICKR/Zonko 12/1/150 solo desde bucket 30, igual que ChipNWin solo desde bucket 27. Catalogo 58 marcas (57 + Zonko). Profit columna: Casinio 704 vs 860 (error 156), LuckyBunny 120 vs 130 (error 10), suma columna profit 8614.01. TOTAL reportado 929/70/9840/1060/8780 cuadra con profit correcto 8780.01 = 9840.01-1060 (a 0.01 por Mega Spinz). Inhouse 0/0/0. teams_kpi desde imagen Team Performance."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -387,6 +387,11 @@
         "vertical": "Sweepstake",
         "advertiser": "SWEEPDREAMS",
         "brand": "Big Pirates"
+      },
+      {
+        "vertical": "Sweepstake",
+        "advertiser": "KIICKR",
+        "brand": "Zonko"
       },
       {
         "vertical": "Others",
@@ -5435,9 +5440,9 @@
         ],
         "MEDIA": [
           0,
-          0,
-          8,
-          1260.0
+          12,
+          9,
+          1410.0
         ],
         "EMAIL": [
           93,
@@ -5535,6 +5540,12 @@
           21,
           3,
           450.0,
+          0.0
+        ],
+        "KIICKR": [
+          12,
+          1,
+          150.0,
           0.0
         ]
       },
@@ -5855,6 +5866,12 @@
           21,
           3,
           450.0,
+          0.0
+        ],
+        "Zonko": [
+          12,
+          1,
+          150.0,
           0.0
         ],
         "MOLOTOV": [
