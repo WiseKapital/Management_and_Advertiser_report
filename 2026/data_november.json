@@ -4,49 +4,49 @@
     "year": 2026,
     "month_key": "2026-11",
     "date_from": "2026-11-01",
-    "date_to": "2026-11-27",
+    "date_to": "2026-11-30",
     "days_in_month": 30,
-    "days_elapsed": 27,
-    "is_month_closed": false,
+    "days_elapsed": 30,
+    "is_month_closed": true,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,25,27,30",
-    "aggregation": "Bucket 1: 28/1/220. Bucket 3: 52/2/310. Bucket 6: 80/4/480. Bucket 9: 65/3/420. Bucket 12: 132/6/728.01. Bucket 15: 50/6/890. Bucket 18: 115/15/1978. Bucket 21: 48/4/588. Bucket 24 (Nov 22-24, 3 dias): 150/9/1288. Bucket 25 (Nov 25 solo, 1 dia): 83/6/800. Bucket 27 (Nov 26-27, 2 dias, fecha 27=date_to): 36/4/528. Bucket 30 en 0.",
-    "bucket_rule": "Bucket label = ultimo dia del bucket. Corte 01-27: buckets 1,3,6,9,12,15,18,21,24 completos, bucket 25 completo Nov 25 solo (1 dia), bucket 27 completo Nov 26-27 (2 dias) fechado 2026-11-27 = date_to. Bucket 30 = Nov 28-30 en 0.",
+    "aggregation": "Bucket 1: 28/1/220. Bucket 3: 52/2/310. Bucket 6: 80/4/480. Bucket 9: 65/3/420. Bucket 12: 132/6/728.01. Bucket 15: 50/6/890. Bucket 18: 115/15/1978. Bucket 21: 48/4/588. Bucket 24 (Nov 22-24, 3 dias): 150/9/1288. Bucket 25 (Nov 25 solo, 1 dia): 83/6/800. Bucket 27 (Nov 26-27, 2 dias): 36/4/528. Bucket 30 (Nov 28-30, 3 dias, fecha 30=date_to, mes cerrado): 51/9/1460.",
+    "bucket_rule": "Bucket label = ultimo dia del bucket. Corte 01-30 mes cerrado: buckets 1,3,6,9,12,15,18,21,24 completos, bucket 25 completo Nov 25 solo (1 dia), bucket 27 completo Nov 26-27 (2 dias), bucket 30 completo Nov 28-30 (3 dias) fechado 2026-11-30 = date_to.",
     "teams_actual": {
       "SOCIAL": {
-        "budget": 996,
-        "signups": 108,
+        "budget": 1097,
+        "signups": 113,
         "ftd": 4,
         "rev": 550,
-        "profit": -446
+        "profit": -547
       },
       "MEDIA": {
         "budget": 1060,
         "signups": 466,
-        "ftd": 35,
-        "rev": 5105,
-        "profit": 4045
+        "ftd": 43,
+        "rev": 6365,
+        "profit": 5305
       },
       "EMAIL": {
-        "budget": 841,
-        "signups": 265,
-        "ftd": 21,
-        "rev": 2575,
-        "profit": 1734
+        "budget": 934,
+        "signups": 311,
+        "ftd": 22,
+        "rev": 2775,
+        "profit": 1841
       },
       "TOTAL": {
-        "budget": 2897,
-        "signups": 839,
-        "ftd": 60,
-        "rev": 8230,
-        "profit": 5333
+        "budget": 3091,
+        "signups": 890,
+        "ftd": 69,
+        "rev": 9690,
+        "profit": 6599
       }
     },
     "advertiser_totals": {
-      "signups": 839,
-      "ftd": 60,
-      "revenue": 8230.01,
+      "signups": 917,
+      "ftd": 69,
+      "revenue": 9690.01,
       "budget": 1060,
-      "profit": 7170.01
+      "profit": 8630.01
     },
     "inhouse_totals": {
       "signups": 0,
@@ -62,9 +62,9 @@
         "revenue": 0
       },
       "Sweepstake": {
-        "signups": 808,
-        "ftd": 60,
-        "revenue": 8230.01
+        "signups": 886,
+        "ftd": 69,
+        "revenue": 9690.01
       },
       "Others": {
         "signups": 0,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "V 01-27: Teams 839/60/8230 = filas 839/60/8230.01, diferencia solo 0.01 por Mega Spinz (EMAIL filas 2575.01 vs teams 2575). Bucket 27 ahora Nov 26-27 completo (2 dias) = Nov 26 anterior 28/3/398 + Nov 27 delta 8/1/130. Delta Nov 27 teams: SOCIAL [6,3,0,0] (996/108/4/550), MEDIA [0,2,1,130] (1060/466/35/5105), EMAIL [32,3,0,0] (841/265/21/2575). Delta Nov 27 advertisers 8/1/130: B2S spinblitz +1, BASHER -1/+1/+130 (Fortuneplay +3/+1/+130, LavishLuck Sweepstakes -4), GAMETIME +7 (Rolling +3, Casinio +4, Pulsz SEO +8, LuckyBunny -8), LUCKY_BUNNY_DIRECT +1 (luckybunny_direct 38->39). Filas finales: spinblitz 7, Fortuneplay 32/4/520, LavishLuck Sweepstakes 46, Rolling 62, Casinio 61, Pulsz SEO 24, LuckyBunny 48/1/130, luckybunny_direct 39. Profit columna errores: Casinio 704 vs 860 (error 156), LuckyBunny 120 vs 130 (error 10), suma columna profit 7004.01, TOTAL correcto 7170.01 = 8230.01-1060. TOTAL reportado 839/60/8230/1060/7170 cuadra a 0.01. Inhouse 0/0/0. teams_kpi desde imagen Team Performance."
+    "correction_note": "V 01-30 mes cerrado: Filas 917/69/9690.01. Teams 890/69/9690, diferencia -27 signups vs filas (FTD y revenue cuadran, revenue a 0.01 por Mega Spinz). Teams delta Nov 28-30 51/9/1460 (SOCIAL +5, MEDIA +0/+8/+1260, EMAIL +46/+1/+200) vs advertisers delta 78/9/1460, gap 27 signups en Nov 28-30 sin asignar a marca, se dejan filas tal cual. Bucket 30 Nov 28-30 (3 dias): teams SOCIAL [101,5,0,0], MEDIA [0,0,8,1260], EMAIL [93,46,1,200]; advertisers B2S +1/+1/+200 (spinblitz +0/+1/+200, hellomillions +1), BASHER -1/+1/+130 (Fortuneplay +3/+1/+130, LavishLuck Sweepstakes -5, Spin Grande +1), CARDCRUSH +14, CHANCED +2 (Chanced +1, Punt +1), ESKHOL +6/+2/+380 (Real Prize 0->6/2/380), GAMETIME +32/+2/+300 (Rolling +7/+2/+300, Casinio +5, Lucky.Me +1, CardCrush +2, Pulsz SEO +6, The Boss +8, RoxyMoxy +1, LuckyBunny +2), LUCKY_BUNNY_DIRECT +3, SWEEPDREAMS +21/+3/+450 (Big Pirates 124->145). Finales: spinblitz 7/2/400, hellomillions 5/2/400, Fortuneplay 35/5/650, LavishLuck Sweepstakes 41, Spin Grande 16, cardcrush_direct 118, Chanced 59, Punt 14, Real Prize 6/2/380, Rolling 69/13/1950, Casinio 66, Lucky.Me 30, CardCrush 16, Pulsz SEO 30, The Boss 34, RoxyMoxy 15, LuckyBunny 50/1/130, luckybunny_direct 42, Big Pirates 145/10/1500. Profit columna: Casinio 704 vs 860 (error 156), LuckyBunny 120 vs 130 (error 10), suma columna profit 8464.01 = TOTAL reportado 917/69/9690/1060/8464.01. Profit correcto 8630.01 = 9690.01-1060. Inhouse 0/0/0 (Bonusclubs y Winning4Fun en TABLA 2 en 0, no en catalogo, igual que antes). teams_kpi desde imagen Team Performance."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -5428,22 +5428,22 @@
       "days_in_bucket": 3,
       "teams": {
         "SOCIAL": [
-          0.0,
-          0,
+          101,
+          5,
           0,
           0.0
         ],
         "MEDIA": [
-          0.0,
           0,
           0,
-          0.0
+          8,
+          1260.0
         ],
         "EMAIL": [
-          0.0,
-          0,
-          0,
-          0.0
+          93,
+          46,
+          1,
+          200.0
         ]
       },
       "advertisers": {
@@ -5466,25 +5466,25 @@
           0.0
         ],
         "B2S": [
-          0,
-          0,
-          0.0,
+          1,
+          1,
+          200.0,
           0.0
         ],
         "BASHER AGENCY": [
-          0,
-          0,
-          0.0,
+          -1,
+          1,
+          130.0,
           0.0
         ],
         "CARDCRUSH": [
-          0,
+          14,
           0,
           0.0,
           0.0
         ],
         "CHANCED": [
-          0,
+          2,
           0,
           0.0,
           0.0
@@ -5496,15 +5496,15 @@
           0.0
         ],
         "ESKHOL_REAL_LONES": [
-          0,
-          0,
-          0.0,
+          6,
+          2,
+          380.0,
           0.0
         ],
         "GAMETIME DIGITAL": [
-          0,
-          0,
-          0.0,
+          32,
+          2,
+          300.0,
           0.0
         ],
         "IMPACT": [
@@ -5514,7 +5514,7 @@
           0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
-          0,
+          3,
           0,
           0.0,
           0.0
@@ -5532,9 +5532,9 @@
           0.0
         ],
         "SWEEPDREAMS": [
-          0,
-          0,
-          0.0,
+          21,
+          3,
+          450.0,
           0.0
         ]
       },
@@ -5594,15 +5594,15 @@
           0.0
         ],
         "hellomillions": [
-          0,
+          1,
           0,
           0.0,
           0.0
         ],
         "spinblitz": [
           0,
-          0,
-          0.0,
+          1,
+          200.0,
           0.0
         ],
         "mcluck": [
@@ -5618,19 +5618,19 @@
           0.0
         ],
         "Fortuneplay": [
-          0,
-          0,
-          0.0,
+          3,
+          1,
+          130.0,
           0.0
         ],
         "LavishLuck Sweepstakes Casino": [
-          0,
+          -5,
           0,
           0.0,
           0.0
         ],
         "Spin Grande": [
-          0,
+          1,
           0,
           0.0,
           0.0
@@ -5642,19 +5642,19 @@
           0.0
         ],
         "cardcrush_direct": [
-          0,
+          14,
           0,
           0.0,
           0.0
         ],
         "Chanced": [
-          0,
+          1,
           0,
           0.0,
           0.0
         ],
         "Punt": [
-          0,
+          1,
           0,
           0.0,
           0.0
@@ -5678,37 +5678,37 @@
           0.0
         ],
         "Real Prize(Eskhol)": [
-          0,
-          0,
-          0.0,
+          6,
+          2,
+          380.0,
           0.0
         ],
         "Rolling Riches": [
-          0,
-          0,
-          0.0,
+          7,
+          2,
+          300.0,
           0.0
         ],
         "Lucky.Me": [
-          0,
+          1,
           0,
           0.0,
           0.0
         ],
         "Casinio": [
-          0,
+          5,
           0,
           0.0,
           0.0
         ],
         "CardCrush": [
-          0,
+          2,
           0,
           0.0,
           0.0
         ],
         "Pulsz SEO": [
-          0,
+          6,
           0,
           0.0,
           0.0
@@ -5720,7 +5720,7 @@
           0.0
         ],
         "The Boss": [
-          0,
+          8,
           0,
           0.0,
           0.0
@@ -5744,13 +5744,13 @@
           0.0
         ],
         "LuckyBunny": [
-          0,
+          2,
           0,
           0.0,
           0.0
         ],
         "RoxyMoxy": [
-          0,
+          1,
           0,
           0.0,
           0.0
@@ -5834,7 +5834,7 @@
           0.0
         ],
         "luckybunny_direct": [
-          0,
+          3,
           0,
           0.0,
           0.0
@@ -5852,9 +5852,9 @@
           0.0
         ],
         "Big Pirates": [
-          0,
-          0,
-          0.0,
+          21,
+          3,
+          450.0,
           0.0
         ],
         "MOLOTOV": [
