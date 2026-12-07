@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-07: Mismo total que 01-04 (163/8/1086), correccion de fecha: 01-04 era 163, 01-07 sigue 163, Dec 5-7 en 0 en bucket 7. Teams 163/8/1086 = filas 163/8/1086, sin gap en signups/FTD/revenue. Teams budget 553 vs filas budget 171: diferencia normal, teams budget es gasto total, filas budget solo Coins Royale sweeps 150 + Slota 21. Teams profit 533 = 1086-553, filas profit 915 = 1086-171. Verticales: Casino 9/0/0 (7Bit 1, Ice 3, FieryPlay 5), Sweepstake 154/8/1086, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ). Catalogo 61 marcas. Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0. Inhouse 0/0/0."
+    "correction_note": "Dic 01-07 CORREGIDO: Verificado marca por marca contra tu tabla. Inhouse corregido a tus 8 marcas exactas: Bonusclubs, ImperialSweeps, NeonSweeps, Wannnasee USA LP, Wannasweep, SuperSlotz sweeps, Sweepzkings, WinningEmpire CA/NZ, todo 0/0/0 (antes tenia 9 viejas de noviembre con Pirates LP, Royalzclub, Spin2Win, Winning4Fun Spins que no estan en tu tabla Dic). Teams 163/8/1086 = filas 163/8/1086, sin gap. Bucket 1 Dec 1 0/0/0, bucket 3 Dec 2 34/1/150, bucket 4 Dec 3-4 129/7/936, bucket 7 Dec 5-7 0/0/0. Suma buckets = tu tabla: 7Bit 1, Ice 3, FieryPlay 5, spinblitz 3, LavishLuck Sweeps 19/1/140, Fortuneplay 1, cardcrush 30/1/200, Chanced 1, Punt 5, Coins Royale sweeps 0/0/0/150, Rolling 9/2/300, Casinio 25/2/176, LuckyBunny 22/1/120, CardCrush 2, Hello 1, ChipNWin 1, LavishLuck 2, The Boss 8, Richsweeps 1, Rolla 1, luckybunny 8/1/150, Pulsz (PULSZ) 3, Big Pirates 12, Slota 0/0/0/21. Teams budget 553 vs filas budget 171: diferencia normal, teams budget gasto total, filas budget solo Coins Royale 150 + Slota 21. Teams profit 533 = 1086-553, filas profit 915 = 1086-171. Verticales Casino 9/0/0, Sweepstake 154/8/1086, Others 0/0/0. Catalogo 61 marcas."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -430,15 +430,14 @@
       }
     ],
     "inhouse_brands": [
+      "Bonusclubs",
       "ImperialSweeps",
-      "Sweepzkings",
-      "Pirates LP",
-      "Royalzclub sweeps",
+      "NeonSweeps",
       "Wannnasee USA LP",
-      "Spin2Win  sweeps LP",
+      "Wannasweep",
       "SuperSlotz sweeps",
-      "WinningEmpire CA/NZ",
-      "Winning4Fun Spins"
+      "Sweepzkings",
+      "WinningEmpire CA/NZ"
     ]
   },
   "daily_records": [
@@ -928,15 +927,14 @@
         ]
       },
       "inhouse": {
+        "Bonusclubs": 0.0,
         "ImperialSweeps": 0.0,
-        "Sweepzkings": 0.0,
-        "Pirates LP": 0.0,
-        "Royalzclub sweeps": 0.0,
+        "NeonSweeps": 0.0,
         "Wannnasee USA LP": 0.0,
-        "Spin2Win  sweeps LP": 0.0,
+        "Wannasweep": 0.0,
         "SuperSlotz sweeps": 0.0,
-        "WinningEmpire CA/NZ": 0.0,
-        "Winning4Fun Spins": 0.0
+        "Sweepzkings": 0.0,
+        "WinningEmpire CA/NZ": 0.0
       }
     },
     {
@@ -1437,15 +1435,14 @@
         ]
       },
       "inhouse": {
+        "Bonusclubs": 0.0,
         "ImperialSweeps": 0.0,
-        "Sweepzkings": 0.0,
-        "Pirates LP": 0.0,
-        "Royalzclub sweeps": 0.0,
+        "NeonSweeps": 0.0,
         "Wannnasee USA LP": 0.0,
-        "Spin2Win  sweeps LP": 0.0,
+        "Wannasweep": 0.0,
         "SuperSlotz sweeps": 0.0,
-        "WinningEmpire CA/NZ": 0.0,
-        "Winning4Fun Spins": 0.0
+        "Sweepzkings": 0.0,
+        "WinningEmpire CA/NZ": 0.0
       }
     },
     {
@@ -1946,15 +1943,14 @@
         ]
       },
       "inhouse": {
+        "Bonusclubs": 0.0,
         "ImperialSweeps": 0.0,
-        "Sweepzkings": 0.0,
-        "Pirates LP": 0.0,
-        "Royalzclub sweeps": 0.0,
+        "NeonSweeps": 0.0,
         "Wannnasee USA LP": 0.0,
-        "Spin2Win  sweeps LP": 0.0,
+        "Wannasweep": 0.0,
         "SuperSlotz sweeps": 0.0,
-        "WinningEmpire CA/NZ": 0.0,
-        "Winning4Fun Spins": 0.0
+        "Sweepzkings": 0.0,
+        "WinningEmpire CA/NZ": 0.0
       }
     },
     {
@@ -2455,15 +2451,14 @@
         ]
       },
       "inhouse": {
+        "Bonusclubs": 0.0,
         "ImperialSweeps": 0.0,
-        "Sweepzkings": 0.0,
-        "Pirates LP": 0.0,
-        "Royalzclub sweeps": 0.0,
+        "NeonSweeps": 0.0,
         "Wannnasee USA LP": 0.0,
-        "Spin2Win  sweeps LP": 0.0,
+        "Wannasweep": 0.0,
         "SuperSlotz sweeps": 0.0,
-        "WinningEmpire CA/NZ": 0.0,
-        "Winning4Fun Spins": 0.0
+        "Sweepzkings": 0.0,
+        "WinningEmpire CA/NZ": 0.0
       }
     }
   ]
