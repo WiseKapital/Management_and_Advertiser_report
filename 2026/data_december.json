@@ -9,8 +9,8 @@
     "days_elapsed": 7,
     "is_month_closed": false,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,25,27,30",
-    "aggregation": "Bucket 1 (Dec 1 alone, 1 day): 0/0/0. Bucket 3 (Dec 2 alone, 1 day): 34/1/150. Bucket 4 (Dec 3-4, 2 days): 129/7/936. Bucket 7 (Dec 5-7, 3 days, date 07=date_to): 0/0/0.",
-    "bucket_rule": "Bucket label = last day of the bucket. Cut 01-07: bucket 1 complete Dec 1 alone (1 day), bucket 3 Dec 2 alone (1 day), bucket 4 Dec 3-4 (2 days), bucket 7 Dec 5-7 (3 days) dated 2026-12-07 = date_to.",
+    "aggregation": "Bucket 1 (Dec 1 solo, 1 dia): 0/0/0. Bucket 3 (Dec 2 solo, 1 dia): 34/1/150. Bucket 4 (Dec 3-4, 2 dias): 129/7/936. Bucket 7 (Dec 5-7, 3 dias, fecha 07=date_to): 0/0/0.",
+    "bucket_rule": "Bucket label = ultimo dia del bucket. Corte 01-07: bucket 1 completo Dec 1 solo (1 dia), bucket 3 Dec 2 solo (1 dia), bucket 4 Dec 3-4 (2 dias), bucket 7 Dec 5-7 (3 dias) fechado 2026-12-07 = date_to.",
     "teams_actual": {
       "SOCIAL": {
         "budget": 171,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dec 01-07: Same total as 01-04 (163/8/1086), date correction: 01-04 was 163, 01-07 is still 163, Dec 5-7 at 0 in bucket 7. Teams 163/8/1086 = rows 163/8/1086, no gap in signups/FTD/revenue. Teams budget 553 vs rows budget 171: normal difference, teams budget is total spend, rows budget only Coins Royale sweeps 150 + Slota 21. Teams profit 533 = 1086-553, rows profit 915 = 1086-171. Verticals: Casino 9/0/0 (7Bit 1, Ice 3, FieryPlay 5), Sweepstake 154/8/1086, Others 0/0/0. FieryPlay already in Casino. Pulsz row 'Pulsz | pulsz' mapped to PULSZ / Pulsz (PULSZ). Catalog 61 brands. Bucket 1 Dec 1 at 0, bucket 3 Dec 2 at 34/1/150, bucket 4 Dec 3-4 at 129/7/936, bucket 7 Dec 5-7 at 0. Inhouse 0/0/0."
+    "correction_note": "Dic 01-07: Mismo total que 01-04 (163/8/1086), correccion de fecha: 01-04 era 163, 01-07 sigue 163, Dec 5-7 en 0 en bucket 7. Teams 163/8/1086 = filas 163/8/1086, sin gap en signups/FTD/revenue. Teams budget 553 vs filas budget 171: diferencia normal, teams budget es gasto total, filas budget solo Coins Royale sweeps 150 + Slota 21. Teams profit 533 = 1086-553, filas profit 915 = 1086-171. Verticales: Casino 9/0/0 (7Bit 1, Ice 3, FieryPlay 5), Sweepstake 154/8/1086, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ). Catalogo 61 marcas. Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0. Inhouse 0/0/0."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -2465,28 +2465,6 @@
         "WinningEmpire CA/NZ": 0.0,
         "Winning4Fun Spins": 0.0
       }
-    }
-  ],
-  "insights_table": [
-    {
-      "main_takeaway": "Performance is highly concentrated in Dec 3-4, which delivered 129 of 163 signups (79%) and $936 of $1,086 revenue (86%), while Dec 5-7 dropped to zero across all teams and advertisers. The month-to-date total is still far below KPI, with signups at 9.8% of target (163 of 1,664) and revenue at 4.2% of target ($1,086 of $26,100).",
-      "proposed_action": "Investigate why Dec 5-7 went to zero, whether it was a pause, budget cap, or tracking issue, and restore delivery. Protect the Dec 3-4 winners instead of spreading budget evenly, and set a daily minimum spend guardrail so no 3-day block goes to zero again."
-    },
-    {
-      "main_takeaway": "SOCIAL is the only team losing money, spending $171 to generate $150 revenue for a -$21 profit, with only 1 FTD from 54 signups (1.9% conversion). MEDIA is the most efficient team with $171 spend, $610 revenue and $439 profit, while EMAIL is profitable but low volume with 35 signups and $326 revenue.",
-      "proposed_action": "Pause or cut SOCIAL spend and reallocate part of its budget to MEDIA. Audit SOCIAL targeting and landing flow to lift FTD conversion before scaling again, and keep EMAIL running at current efficiency while testing one new angle to grow volume."
-    },
-    {
-      "main_takeaway": "GAMETIME DIGITAL drives 72 signups (44%), 5 of 8 FTDs (63%) and $596 revenue (55%), led by Rolling Riches (9 signups, 2 FTDs, $300), Casinio (25 signups, 2 FTDs, $176) and LuckyBunny (22 signups, 1 FTD, $120). This concentration creates dependency risk if one brand slows down.",
-      "proposed_action": "Scale the three proven GAMETIME brands with a small budget increase and keep their creatives fresh. In parallel, test one secondary advertiser, such as BASHER AGENCY or CARDCRUSH, to build a second revenue source and reduce dependency on GAMETIME."
-    },
-    {
-      "main_takeaway": "Coins Royale sweeps ($150 budget) and Slota ($21 budget) consumed the entire $171 advertiser budget with zero signups, zero FTDs and zero revenue. Casino as a vertical also shows 9 signups with zero FTDs and zero revenue, including 7Bit Casino (1), Ice Casino (3) and FieryPlay Casino (5).",
-      "proposed_action": "Pause Coins Royale sweeps and Slota spend immediately until they show signups or FTDs. For Casino, review the signup-to-FTD funnel and offer flow, and either fix the conversion path or pause Casino traffic and move that budget to Sweepstake winners."
-    },
-    {
-      "main_takeaway": "Sweepstake carries all revenue at $1,086 from 154 signups and 8 FTDs, while Inhouse brands remain at zero across all 9 brands with no signups, FTDs or revenue. The current mix has no contribution from Inhouse to offset paid advertiser risk.",
-      "proposed_action": "Keep Sweepstake as the core focus for now. Launch a small, controlled Inhouse test on one brand only with a capped budget to validate whether it can produce FTDs, and do not scale Inhouse until it shows at least one FTD."
     }
   ]
 }
