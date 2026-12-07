@@ -67,10 +67,6 @@
   tr.total-row td{font-weight:700;background:#fafbfc;border-top:1px solid #e2e8f0;} .num{font-variant-numeric:tabular-nums;}
   .report-table thead th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;}
   .report-table thead th.active-col{color:var(--blue);} .report-table tbody td{font-size:13px;} .report-table tbody tr:hover{background:#fbfcfd;}
-  .takeaways-table{width:100%;border-collapse:collapse;border:1px solid #e2e8f0;table-layout:fixed;}
-  .takeaways-table th,.takeaways-table td{text-align:left;white-space:normal;padding:12px 16px;border:1px solid #e2e8f0;vertical-align:top;width:50%;}
-  .takeaways-table thead th{background:#f8fafc;color:#111827;font-size:13px;font-weight:700;}
-  .takeaways-table tbody td{height:44px;background:#fff;font-size:13px;color:var(--ink);}
   #loadingOverlay{display:none;position:fixed;inset:0;background:rgba(255,255,255,.8);align-items:center;justify-content:center;z-index:9999;font-weight:600;font-size:15px;color:#111827;}
   @media (max-width:1100px){ .cards{grid-template-columns:repeat(2,1fr);} .charts-2col{grid-template-columns:1fr;} }
 </style>
@@ -134,23 +130,6 @@
       <tbody></tbody><tfoot></tfoot>
     </table>
   </div>
-  <div class="panel">
-    <h3 style="margin-bottom:14px;">Main Takeaways</h3>
-    <table class="takeaways-table" id="mainTakeawaysTable">
-      <thead>
-        <tr>
-          <th>Main takeaways</th>
-          <th>Propose action items</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td></td>
-          <td></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
 </div>
 
 <script>
@@ -204,9 +183,6 @@ async function filterAndRenderAll(){
   const ak={EMAIL:{budget:0,signups:0,users:0,revenue:0,profit:0},MEDIA:{budget:0,signups:0,users:0,revenue:0,profit:0},SOCIAL:{budget:0,signups:0,users:0,revenue:0,profit:0},"Grand total":{budget:0,signups:0,users:0,revenue:0,profit:0}};
   mir.forEach(mk=>{const md=LOADED_MONTHS[mk],[yv,mv]=mk.split('-').map(Number),k=(md&&md.teams_kpi)?md.teams_kpi:generateZeroMonth(yv,mv).teams_kpi;["EMAIL","MEDIA","SOCIAL","Grand total"].forEach(t=>{if(k[t])["budget","signups","users","revenue","profit"].forEach(f=>ak[t][f]+=Number(k[t][f])||0);});});
   CURRENT.baseKpi=ak;
-  const ins=[];
-  mir.forEach(mk=>{const md=LOADED_MONTHS[mk];if(md&&Array.isArray(md.insights_table))md.insights_table.forEach(it=>{if(it&&(it.main_takeaway||it.proposed_action))ins.push(it);});});
-  CURRENT.insights=ins;
 
   const tt={EMAIL:{budget:0,signups:0,users:0,revenue:0},MEDIA:{budget:0,signups:0,users:0,revenue:0},SOCIAL:{budget:0,signups:0,users:0,revenue:0}};
   recs.forEach(d=>{if(d.teams) for(const[t,a]of Object.entries(d.teams)) if(tt[t]){tt[t].budget+=a[0];tt[t].signups+=a[1];tt[t].users+=a[2];tt[t].revenue+=a[3];}});
@@ -312,14 +288,7 @@ function renderInhouseTable(){
   let ts=0,tf2=0,tr=0,tb2=0,tp=0; CURRENT.inhouseBrands.forEach(r=>{ts+=r.signups;tf2+=r.ftd;tr+=r.revenue;tb2+=r.budget;tp+=r.profit;});
   tf.innerHTML=`<tr class="total-row"><td style="text-align:left;">Total</td><td class="num">${fmtInt(ts)}</td><td class="num">${fmtInt(tf2)}</td><td class="num">${fmtMoney(tr)}</td><td class="num">${fmtMoney(tb2)}</td><td class="num">${fmtMoney(tp)}</td><td class="num">—</td></tr>`;
 }
-function renderTakeaways(){
-  const tb=document.querySelector('#mainTakeawaysTable tbody');
-  if(!tb)return;
-  const rows=CURRENT.insights||[];
-  const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-  tb.innerHTML=rows.length?rows.map(r=>`<tr><td style="line-height:1.5;">${esc(r.main_takeaway)}</td><td style="line-height:1.5;">${esc(r.proposed_action)}</td></tr>`).join(''):'<tr><td></td><td></td></tr>';
-}
-function renderAll(){renderCards();renderTeams();renderDaily();renderUnifiedTable();renderAdvRevBar();renderTeamPie();renderInhouseTable();renderTakeaways();}
+function renderAll(){renderCards();renderTeams();renderDaily();renderUnifiedTable();renderAdvRevBar();renderTeamPie();renderInhouseTable();}
 
 let offerWallWin=null;
 function openOfferWallWindow(){
@@ -357,7 +326,7 @@ function openOfferWallWindow(){
     '.empty-state{text-align:center;padding:44px 20px;color:#64748b;font-size:13.5px;background:#fff;}',
     '.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(15,23,42,.5);z-index:1000;align-items:center;justify-content:center;padding:16px;}.modal-backdrop.open{display:flex;}.modal{background:#f8fafc;border-radius:16px;width:100%;max-width:1060px;max-height:94vh;display:flex;flex-direction:column;overflow:hidden;}.modal-head{background:#fff;padding:14px 20px;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between;align-items:center;}.modal-head h2{font-size:16px;font-weight:700;}.modal-close{background:none;border:none;font-size:22px;cursor:pointer;color:#64748b;}.modal-body{padding:14px 18px;overflow:auto;display:flex;flex-direction:column;gap:10px;}',
     '.sec-card{border:1px solid #d5dbe4;border-radius:10px;overflow:hidden;background:#fff;}.sec-head{padding:5px 12px;font-size:10.5px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:#111827;border-bottom:1px solid rgba(0,0,0,.08);}.sec-body{padding:10px 12px;display:grid;gap:10px;align-items:end;}.sec-grid-info{grid-template-columns:1fr 1fr 2fr 1.4fr;}.sec-grid-source{grid-template-columns:1fr 1fr 1.15fr 1.6fr 2.2fr;}.sec-cards-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}.sec-grid-3{grid-template-columns:repeat(3,1fr);}.sec-grid-1{grid-template-columns:1fr;}',
-    '.field-grp{display:flex;flex-direction:column;gap:4px;min-width:0;}.field-grp label{font-size:10px;font-weight:700;text-transform:uppercase;color:#47569;}.field-grp input,.field-grp textarea{width:100%;min-width:0;border:1px solid #cbd5e1;background:#fff;border-radius:7px;padding:6px 8px;font-size:12.5px;color:#111827;outline:none;}.field-grp input[type="number"],.field-grp input.input-readonly{text-align:center;padding:6px 4px;}.field-grp textarea{resize:vertical;}.field-grp input.input-readonly{background:rgba(255,255,255,.55);border-style:dashed;color:#334155;font-weight:700;cursor:default;}.field-grp input:not(.input-readonly):focus,.field-grp textarea:focus{border-color:#2f6fed;}.modal-foot{background:#fff;padding:12px 20px;border-top:1px solid #e5e7eb;display:flex;justify-content:flex-end;gap:10px;}',
+    '.field-grp{display:flex;flex-direction:column;gap:4px;min-width:0;}.field-grp label{font-size:10px;font-weight:700;text-transform:uppercase;color:#475569;}.field-grp input,.field-grp textarea{width:100%;min-width:0;border:1px solid #cbd5e1;background:#fff;border-radius:7px;padding:6px 8px;font-size:12.5px;color:#111827;outline:none;}.field-grp input[type="number"],.field-grp input.input-readonly{text-align:center;padding:6px 4px;}.field-grp textarea{resize:vertical;}.field-grp input.input-readonly{background:rgba(255,255,255,.55);border-style:dashed;color:#334155;font-weight:700;cursor:default;}.field-grp input:not(.input-readonly):focus,.field-grp textarea:focus{border-color:#2f6fed;}.modal-foot{background:#fff;padding:12px 20px;border-top:1px solid #e5e7eb;display:flex;justify-content:flex-end;gap:10px;}',
     '@media(max-width:900px){.sec-cards-row{grid-template-columns:1fr;}.sec-grid-info,.sec-grid-source,.sec-grid-3{grid-template-columns:repeat(2,1fr);}}',
     '</style></head><body>',
     '<div class="header"><div class="header-left"><h1>Offer Wall / Management View</h1>',
