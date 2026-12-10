@@ -20,11 +20,11 @@
         "profit": -61
       },
       "MEDIA": {
-        "budget": 171,
+        "budget": 411,
         "signups": 108,
         "ftd": 6,
         "rev": 910,
-        "profit": 739
+        "profit": 499
       },
       "EMAIL": {
         "budget": 301,
@@ -34,11 +34,11 @@
         "profit": 201
       },
       "TOTAL": {
-        "budget": 683,
+        "budget": 923,
         "signups": 248,
         "ftd": 12,
         "rev": 1562,
-        "profit": 879
+        "profit": 639
       }
     },
     "advertiser_totals": {
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-10: Total 248/12/1562, delta Dec 8-10 85/4/476 vs 01-07 163/8/1086. Teams 248/12/1562 = filas 248/12/1562, sin gap en signups/FTD/revenue. Teams budget 683 vs filas budget 411: diferencia normal, teams budget es gasto total, filas budget Coins Royale sweeps 150 + WowVegas 120 + Pulsz 120 + Slota 21 = 411. Teams profit 879 = 1562-683, filas profit 1151 = 1562-411. Verticales: Casino 12/0/0 (7Bit 1, Ice 5, FieryPlay 6), Sweepstake 236/12/1562, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ), ahora con budget 120. Nuevos en 01-10: hellomillions 2, Luckyvibe 1, Sweet Sweeps 2, WowVegas 0/0/0/120. Correccion Fortuneplay: en 01-07 tenia 1, en tabla 01-10 no aparece (0), bucket 10 Fortuneplay -1 para cuadrar, BASHER 12 = Lavish 10 + Luckyvibe 1 + Sweet 2 - Fortuneplay 1. Chanced ahora 2/1/150 (antes 1/0/0), Rolling 12/3/450, Casinio 50/4/352. Catalogo 62 marcas (61 + Luckyvibe). Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0, bucket 10 Dec 8-10 en 85/4/476. Inhouse 0/0/0."
+    "correction_note": "Dic 01-10 CORREGIDO Media budget 411: Total 248/12/1562, delta Dec 8-10 85/4/476 vs 01-07 163/8/1086. Teams 248/12/1562 = filas 248/12/1562, sin gap en signups/FTD/revenue. Teams: SOCIAL 211/85/1/150/-61, MEDIA 411/108/6/910/499 (910-411=499, no 739 que era con budget viejo 171), EMAIL 301/55/5/502/201, TOTAL 923/248/12/1562/639 (1562-923=639). Teams budget 923 vs filas budget 411: diferencia normal, teams budget es gasto total, filas budget Coins Royale sweeps 150 + WowVegas 120 + Pulsz 120 + Slota 21 = 411. Teams profit 639 = 1562-923, filas profit 1151 = 1562-411. Media budget corregido 171 -> 411, delta bucket 10 Media budget 240 (411-171), bucket 10 teams MEDIA 240/34/2/300. Verticales: Casino 12/0/0 (7Bit 1, Ice 5, FieryPlay 6), Sweepstake 236/12/1562, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ), ahora con budget 120. Nuevos en 01-10: hellomillions 2, Luckyvibe 1, Sweet Sweeps 2, WowVegas 0/0/0/120. Correccion Fortuneplay: en 01-07 tenia 1, en tabla 01-10 no aparece (0), bucket 10 Fortuneplay -1 para cuadrar, BASHER 12 = Lavish 10 + Luckyvibe 1 + Sweet 2 - Fortuneplay 1. Chanced ahora 2/1/150 (antes 1/0/0), Rolling 12/3/450, Casinio 50/4/352. Catalogo 62 marcas (61 + Luckyvibe). Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0, bucket 10 Dec 8-10 en 85/4/476. Inhouse 0/0/0."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -2508,7 +2508,7 @@
           0.0
         ],
         "MEDIA": [
-          0,
+          240,
           34,
           2,
           300.0
