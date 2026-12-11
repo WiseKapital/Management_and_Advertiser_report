@@ -20,11 +20,11 @@
         "profit": -74
       },
       "MEDIA": {
-        "budget": 171,
+        "budget": 411,
         "signups": 129,
         "ftd": 6,
         "rev": 910,
-        "profit": 739
+        "profit": 499
       },
       "EMAIL": {
         "budget": 331,
@@ -34,11 +34,11 @@
         "profit": 171
       },
       "TOTAL": {
-        "budget": 726,
+        "budget": 966,
         "signups": 278,
         "ftd": 12,
         "rev": 1562,
-        "profit": 836
+        "profit": 596
       }
     },
     "advertiser_totals": {
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-11: Total 278/12/1562, delta Dec 11 solo 30/0/0 vs 01-10 248/12/1562. Teams 278/12/1562 = filas 278/12/1562, sin gap en signups/FTD/revenue. Teams: SOCIAL 224/92/1/150/-74 (150-224), MEDIA 171/129/6/910/739 (910-171), EMAIL 331/57/5/502/171 (502-331), TOTAL 726/278/12/1562/836 (1562-726). Teams budget 726 vs filas budget 411: diferencia normal, teams budget es gasto total, filas budget Coins Royale sweeps 150 + WowVegas 120 + Pulsz 120 + Slota 21 = 411. Teams profit 836 = 1562-726, filas profit 1151 = 1562-411. CORRECCION Media budget: en 01-10 corregido era 411, en 01-11 es 171, bucket 11 Media budget -240 (171-411) para cuadrar, bucket 11 teams MEDIA -240/21/0/0. Delta Dec 11 signups: Sweet Sweeps +1, cardcrush +4, Casinio +2, LuckyBunny +4, Baba +1, Big Pirates +18 = 30. Verticales: Casino 12/0/0 (7Bit 1, Ice 5, FieryPlay 6), Sweepstake 266/12/1562, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ) con budget 120. Catalogo 62 marcas (61 + Luckyvibe). Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0, bucket 10 Dec 8-10 en 85/4/476, bucket 11 Dec 11 en 30/0/0. Inhouse 0/0/0."
+    "correction_note": "Dic 01-11 CORREGIDO Media budget 411: Total 278/12/1562, delta Dec 11 solo 30/0/0 vs 01-10 248/12/1562. Teams 278/12/1562 = filas 278/12/1562, sin gap en signups/FTD/revenue. Teams: SOCIAL 224/92/1/150/-74 (150-224), MEDIA 411/129/6/910/499 (910-411=499, no 739 que era con budget viejo 171), EMAIL 331/57/5/502/171 (502-331), TOTAL 966/278/12/1562/596 (1562-966=596). Teams budget 966 vs filas budget 411: diferencia normal, teams budget es gasto total, filas budget Coins Royale sweeps 150 + WowVegas 120 + Pulsz 120 + Slota 21 = 411. Teams profit 596 = 1562-966, filas profit 1151 = 1562-411. Media budget se mantiene en 411 como en 01-10 corregido (no 171), bucket 11 Media budget 0 (411-411), bucket 11 teams MEDIA 0/21/0/0. Delta Dec 11 signups: Sweet Sweeps +1, cardcrush +4, Casinio +2, LuckyBunny +4, Baba +1, Big Pirates +18 = 30. Verticales: Casino 12/0/0 (7Bit 1, Ice 5, FieryPlay 6), Sweepstake 266/12/1562, Others 0/0/0. FieryPlay ya en Casino. Pulsz fila 'Pulsz | pulsz' mapeada a PULSZ / Pulsz (PULSZ) con budget 120. Catalogo 62 marcas (61 + Luckyvibe). Bucket 1 Dec 1 en 0, bucket 3 Dec 2 en 34/1/150, bucket 4 Dec 3-4 en 129/7/936, bucket 7 Dec 5-7 en 0, bucket 10 Dec 8-10 en 85/4/476, bucket 11 Dec 11 en 30/0/0. Inhouse 0/0/0."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -3023,7 +3023,7 @@
           0.0
         ],
         "MEDIA": [
-          -240,
+          0,
           21,
           0,
           0.0
