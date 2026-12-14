@@ -9,7 +9,7 @@
     "days_elapsed": 14,
     "is_month_closed": false,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,27,30",
-    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 106/6/618. Bucket 6 (Dec 4-6, 3 dias): 57/2/468. Bucket 9 (Dec 7-9, 3 dias): 64/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 96/4/487.99. Bucket 14 (Dec 13-14, 2 dias, fecha 14=date_to): 69/2/658.67.",
+    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 106/6/618. Bucket 6 (Dec 4-6, 3 dias): 57/2/468. Bucket 9 (Dec 7-9, 3 dias): 64/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 96/4/487.99. Bucket 14 (Dec 13-14, 2 dias, fecha 14=date_to): 103/6/1458.67.",
     "bucket_rule": "Bucket label = ultimo dia del bucket. Corte 01-14 ESTANDAR 3 EN 3: bucket 1 Dec 1 (1 dia), bucket 3 Dec 2-3 (2 dias), bucket 6 Dec 4-6 (3 dias), bucket 9 Dec 7-9 (3 dias), bucket 12 Dec 10-12 (3 dias), bucket 14 Dec 13-14 (2 dias, corte parcial) fechado 2026-12-14 = date_to. Reparto estimado parejo por dia dentro de cada corte original porque no hay desglose diario.",
     "teams_actual": {
       "SOCIAL": {
@@ -21,10 +21,10 @@
       },
       "MEDIA": {
         "budget": 171,
-        "signups": 187,
-        "ftd": 11,
-        "rev": 1810,
-        "profit": 1639
+        "signups": 221,
+        "ftd": 15,
+        "rev": 2610,
+        "profit": 2439
       },
       "EMAIL": {
         "budget": 422,
@@ -35,18 +35,18 @@
       },
       "TOTAL": {
         "budget": 891,
-        "signups": 392,
-        "ftd": 18,
-        "rev": 2550,
-        "profit": 1659
+        "signups": 426,
+        "ftd": 22,
+        "rev": 3350,
+        "profit": 2459
       }
     },
     "advertiser_totals": {
-      "signups": 392,
-      "ftd": 18,
-      "revenue": 2550.0,
+      "signups": 426,
+      "ftd": 22,
+      "revenue": 3350.0,
       "budget": 171,
-      "profit": 2379.0
+      "profit": 3179.0
     },
     "inhouse_totals": {
       "signups": 0,
@@ -62,9 +62,9 @@
         "revenue": 0
       },
       "Sweepstake": {
-        "signups": 370,
-        "ftd": 18,
-        "revenue": 2550.0
+        "signups": 404,
+        "ftd": 22,
+        "revenue": 3350.0
       },
       "Others": {
         "signups": 0,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-14 RE-BUCKEADO a 3 en 3 estandar 1,3,6,9,12,14 para que el grafico muestre Dec 1, Dec 3, Dec 6, Dec 9, Dec 12, Dec 14 y no Dec 1,2,4,7,10,11,14. Totales iguales: 392/18/2550. Teams 392/18/2550 = filas 392/18/2550. Teams: SOCIAL 298/134/1/150/-148, MEDIA 171/187/11/1810/1639, EMAIL 422/71/6/590/168, TOTAL 891/392/18/2550/1659. Teams budget 891 vs filas budget 171: diferencia normal, filas budget solo Coins Royale 150 + Slota 21 = 171. Verticales: Casino 22/0/0 (7Bit 1, FieryPlay 11, Ice 10), Sweepstake 370/18/2550, Others 0/0/0. Catalogo 62 marcas. Inhouse 0/0/0."
+    "correction_note": "Dic 01-14 CORREGIDO con Pulsz: Total 426/22/3350, delta vs 392/18/2550 es +34/4/800 solo Pulsz (3/0/0 -> 37/4/800), resto de marcas igual. Teams 426/22/3350 = filas 426/22/3350, sin gap. CORRECCIONES del mensaje: Media team venia como 224 signups / 2640 revenue / 2439 profit, pero 2640-171=2469 no 2439, y 134+224+71=429 no cuadra con filas. Se usa Media 221/15/2610/2439 porque 2610-171=2439 y 134+221+71=426 cuadra con filas (suma de filas 426, no 429). Filas suma: Casino 22 (7Bit 1, FieryPlay 11, Ice 10), B2S 10 (hellomillions 4/2/400, spinblitz 5/1/200, mcluck 1), BASHER 38 (Lavish 34/1/140, Luckyvibe 1, Sweet Sweeps 3), CARDCRUSH 45/1/200, CHANCED 14 (Chanced 2/1/150, Punt 12), GAMETIME 183 (Rolling 12/3/450, Casinio 65/5/440, LuckyBunny 58/1/120, CardCrush 5, The Boss 13, ChipNWin 1, Baba 8, LavishLuck 4, Hello 5, Richsweeps 2, Rolla 1, Spinblitz SEO 1, Sweet Sweep 8), LUCKY 9/1/150, PULSZ 37/4/800, SWEEPDREAMS 68/2/300 = 426/22/3350. Teams: SOCIAL 298/134/1/150/-148, MEDIA 171/221/15/2610/2439, EMAIL 422/71/6/590/168, TOTAL 891/426/22/3350/2459 (3350-891). Teams budget 891 vs filas budget 171: diferencia normal, filas budget solo Coins Royale 150 + Slota 21 = 171. Verticales: Casino 22/0/0, Sweepstake 404/22/3350, Others 0/0/0. Catalogo 62 marcas (61 + Luckyvibe). Inhouse 0/0/0. Pulsz fila 'pulsz' mapeada a PULSZ / Pulsz (PULSZ)."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -3036,9 +3036,9 @@
         ],
         "MEDIA": [
           -160,
-          32,
-          2,
-          600.0
+          66,
+          6,
+          1400.0
         ],
         "EMAIL": [
           60,
@@ -3145,9 +3145,9 @@
           0.0
         ],
         "PULSZ": [
-          0,
-          0,
-          0.0,
+          34,
+          4,
+          800.0,
           -80.0
         ]
       },
@@ -3195,9 +3195,9 @@
           0.0
         ],
         "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
+          34,
+          4,
+          800.0,
           -80.0
         ],
         "cardcrush_direct": [
