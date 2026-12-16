@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-16: Total 586/26/4050 segun suma fila por fila, delta Dec 15-16 +194/8/1500 vs 01-14 en archivo 392/18/2550. Teams 586/26/4050 = filas 586/26/4050. CORRECCIONES del mensaje: total venia como 582 signups / 2612 profit, pero suma de filas da 586 signups y profit 4050-438=3612, no 2612. Teams venia MEDIA 330 signups, se usa 334 para cuadrar con filas (157+334+95=586). Teams: SOCIAL 334/157/1/150/-184, MEDIA 438/334/19/3310/2872, EMAIL 482/95/6/590/108, TOTAL 1254/586/26/4050/2796 (4050-1254). Teams budget 1254 vs filas budget 438: diferencia normal, filas budget Coins Royale 300 + Hello 110 + Luckyvibe 7 + Slota 21 = 438, iguala MEDIA budget 438. Delta Dec 15-16: Ice +10, Fiery +6, hellomillions +1, spinblitz +2, Lavish +20, Luckyvibe +1/7 budget, cardcrush +4, Coins Royale sweeps +150 budget, LuckyBunny +14, Baba +9 (8->17), The Boss +4, LavishLuck +10, Pulsz SEO +1, Jackpotgo +7 NUEVA, Hello +110 budget, luckybunny +7, megabonanza +22/1/200 (MegaBonanza D, antes MegaBonanza en OTHERS 0), Pulsz +37/5/1000 (3/0/0->40/5/1000), Big Pirates +39/2/300 = 194/8/1500. Filas total: Casino 38 (7Bit 1, Ice 20, FieryPlay 17), B2S 13, BASHER 59, CARDCRUSH 49/1/200, CHANCED 14, GAMETIME 228, LUCKY 16/1/150, MegaBonanza D 22/1/200, PULSZ 40/5/1000, SWEEPDREAMS 107/4/600 = 586/26/4050. Verticales: Casino 38/0/0, Sweepstake 548/26/4050, Others 0/0/0. Catalogo 63 marcas (62 + Jackpotgo, MegaBonanza actualizada a megabonanza/MegaBonanza D). Inhouse 0/0/0, union de marcas del archivo y tabla. Buckets anteriores sin cambio de valores, solo se agregan claves nuevas en 0."
+    "correction_note": "Dic 01-16: Total 586/26/4050 segun suma fila por fila, delta Dec 15-16 +194/8/1500 vs 01-14 en archivo 392/18/2550. Teams 586/26/4050 = filas 586/26/4050. CORRECCIONES del mensaje: total venia como 582 signups / 2612 profit, pero suma de filas da 586 signups y profit 4050-438=3612, no 2612. Teams venia MEDIA 330 signups, se usa 334 para cuadrar con filas (157+334+95=586). Teams: SOCIAL 334/157/1/150/-184, MEDIA 438/334/19/3310/2872, EMAIL 482/95/6/590/108, TOTAL 1254/586/26/4050/2796 (4050-1254). Teams budget 1254 vs filas budget 438: diferencia normal, filas budget Coins Royale 300 + Hello 110 + Luckyvibe 7 + Slota 21 = 438, iguala MEDIA budget 438. Delta Dec 15-16: Ice +10, Fiery +6, hellomillions +1, spinblitz +2, Lavish +20, Luckyvibe +1/7 budget, cardcrush +4, Coins Royale sweeps +150 budget, LuckyBunny +14, Baba +9 (8->17), The Boss +4, LavishLuck +10, Pulsz SEO +1, Jackpotgo +7 NUEVA, Hello +110 budget, luckybunny +7, megabonanza +22/1/200 (MegaBonanza D, antes MegaBonanza en OTHERS 0), Pulsz +37/5/1000 (3/0/0->40/5/1000), Big Pirates +39/2/300 = 194/8/1500. Filas total: Casino 38 (7Bit 1, Ice 20, FieryPlay 17), B2S 13, BASHER 59, CARDCRUSH 49/1/200, CHANCED 14, GAMETIME 228, LUCKY 16/1/150, MegaBonanza D 22/1/200, PULSZ 40/5/1000, SWEEPDREAMS 107/4/600 = 586/26/4050. Verticales: Casino 38/0/0, Sweepstake 548/26/4050, Others 0/0/0. Catalogo 63 marcas (62 + Jackpotgo, MegaBonanza actualizada a megabonanza/MegaBonanza D). Inhouse 0/0/0, union de marcas del archivo y tabla. Buckets anteriores sin cambio de valores, solo se agregan claves nuevas en 0. CORRECCION Pulsz: clave 'Pulsz (PULSZ)' renombrada a 'pulsz' exacto como tabla Sweepstake/PULSZ/pulsz 40/5/1000, y catalogo PULSZ brand a 'pulsz' para que coincida exacto y no caiga en Others. GAMETIME 'Pulsz' queda separado."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -396,7 +396,7 @@
       {
         "vertical": "Sweepstake",
         "advertiser": "PULSZ",
-        "brand": "Pulsz"
+        "brand": "pulsz"
       },
       {
         "vertical": "Others",
@@ -909,12 +909,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          0.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -964,6 +958,12 @@
           0.0
         ],
         "Jackpotgo": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "pulsz": [
           0,
           0,
           0.0,
@@ -1439,12 +1439,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          0.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -1494,6 +1488,12 @@
           0.0
         ],
         "Jackpotgo": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "pulsz": [
           0,
           0,
           0.0,
@@ -1969,12 +1969,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          3,
-          0,
-          0.0,
-          0.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -2025,6 +2019,12 @@
         ],
         "Jackpotgo": [
           0,
+          0,
+          0.0,
+          0.0
+        ],
+        "pulsz": [
+          3,
           0,
           0.0,
           0.0
@@ -2499,12 +2499,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          0.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -2554,6 +2548,12 @@
           0.0
         ],
         "Jackpotgo": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "pulsz": [
           0,
           0,
           0.0,
@@ -3029,12 +3029,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          120.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -3088,6 +3082,12 @@
           0,
           0.0,
           0.0
+        ],
+        "pulsz": [
+          0,
+          0,
+          0.0,
+          120.0
         ]
       },
       "inhouse": {
@@ -3559,12 +3559,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          0.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -3614,6 +3608,12 @@
           0.0
         ],
         "Jackpotgo": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "pulsz": [
           0,
           0,
           0.0,
@@ -4089,12 +4089,6 @@
           0.0,
           0.0
         ],
-        "Pulsz (PULSZ)": [
-          0,
-          0,
-          0.0,
-          -120.0
-        ],
         "MOLOTOV": [
           0,
           0,
@@ -4148,6 +4142,12 @@
           0,
           0.0,
           0.0
+        ],
+        "pulsz": [
+          0,
+          0,
+          0.0,
+          -120.0
         ]
       },
       "inhouse": {
@@ -4305,12 +4305,6 @@
           0,
           0,
           0.0,
-          0.0
-        ],
-        "Pulsz (PULSZ)": [
-          37,
-          5,
-          1000.0,
           0.0
         ],
         "Chanced": [
@@ -4677,6 +4671,12 @@
           0,
           0,
           0.0,
+          0.0
+        ],
+        "pulsz": [
+          37,
+          5,
+          1000.0,
           0.0
         ]
       },
