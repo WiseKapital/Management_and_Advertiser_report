@@ -9,7 +9,7 @@
     "days_elapsed": 21,
     "is_month_closed": false,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,27,30",
-    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 96/6/618. Bucket 6 (Dec 4-6, 3 dias): 53/2/468. Bucket 9 (Dec 7-9, 3 dias): 59/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 92/4/487.99. Bucket 15 (Dec 13-15, 3 dias): 177/8/1808.67. Bucket 18 (Dec 16-18, 3 dias): 245/10/1225. Bucket 21 (Dec 19-21, 3 dias): 113/6/1020.",
+    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 96/6/618. Bucket 6 (Dec 4-6, 3 dias): 53/2/468. Bucket 9 (Dec 7-9, 3 dias): 59/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 92/4/487.99. Bucket 15 (Dec 13-15, 3 dias): 177/8/1808.67. Bucket 18 (Dec 16-18, 3 dias): 245/10/1225. Bucket 21 (Dec 19-21, 3 dias): 136/6/1030.",
     "bucket_rule": "Bucket label = ultimo dia del bucket. ESTANDAR 3 EN 3 desde 1: bucket 1 Dec 1 (1 dia), bucket 3 Dec 2-3 (2 dias), bucket 6 Dec 4-6 (3 dias), bucket 9 Dec 7-9 (3 dias), bucket 12 Dec 10-12 (3 dias), bucket 15 Dec 13-15 (3 dias), bucket 18 Dec 16-18 (3 dias), bucket 21 Dec 19-21 (3 dias) fechado 2026-12-21 = date_to. Siguientes: 24, 27, 30.",
     "teams_actual": {
       "SOCIAL": {
@@ -42,11 +42,11 @@
       }
     },
     "advertiser_totals": {
-      "signups": 835,
+      "signups": 858,
       "ftd": 40,
-      "revenue": 5945.0,
+      "revenue": 5955.0,
       "budget": 855,
-      "profit": 5090.0
+      "profit": 5100.0
     },
     "inhouse_totals": {
       "signups": 0,
@@ -62,9 +62,9 @@
         "revenue": 0
       },
       "Sweepstake": {
-        "signups": 776,
+        "signups": 799,
         "ftd": 40,
-        "revenue": 5945.0
+        "revenue": 5955.0
       },
       "Others": {
         "signups": 0,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-21 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21. LavishLuck Sweepstakes Casino corregido a 22/1/140: advertiser filas suman 835/40/5945, no 855/40/5945 del total de la tabla: gap signups -20 contra total tabla. Budget 855 y profit 5090 si cuadran. Teams tal cual pasados suman 858/40/5955: SOCIAL 493/246/3/480/-13, MEDIA 990/493/29/4610/3620, EMAIL 633/119/8/865/232, TOTAL 2116/858/40/5955/3839. Gap signups teams 858 vs advertiser filas 835 = 23; revenue teams 5955 vs advertiser 5945 = 10; FTD cuadra 40. Inhouse 0/0/0 signups/ftd/revenue, budget 135 NeonSweeps, profit -135; MEDIA budget 990 = advertiser budget 855 + inhouse 135. Verticales advertiser: Casino 59/0/0, Sweepstake 776/40/5945, Others 0/0/0. Catalogo 66 marcas. pulsz exacto: Sweepstake/PULSZ/pulsz 45/5/1000, separado de GAMETIME Pulsz 0. WowVegas 1 en Sweepstake/GAMETIME. Buckets advertiser: 1:0/0/0, 3:96/6/618, 6:53/2/468, 9:59/4/317.34, 12:92/4/487.99, 15:177/8/1808.67, 18:245/10/1225, 21:113/6/1020. Bucket21 teams 134/6/1030."
+    "correction_note": "Dic 01-21 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21. LavishLuck Sweepstakes Casino corregido a 45/1/150: advertiser filas suman 858/40/5955 y cuadran con teams 858/40/5955. Total de la tabla dice 855/40/5945, 3 signups y 10 revenue menos que la suma fila por fila. Budget 855, profit filas 5100. Teams: SOCIAL 493/246/3/480/-13, MEDIA 990/493/29/4610/3620, EMAIL 633/119/8/865/232, TOTAL 2116/858/40/5955/3839. Inhouse 0/0/0 signups/ftd/revenue, budget 135 NeonSweeps, profit -135; MEDIA budget 990 = advertiser budget 855 + inhouse 135. Verticales advertiser: Casino 59/0/0, Sweepstake 799/40/5955, Others 0/0/0. Catalogo 66 marcas. pulsz exacto: Sweepstake/PULSZ/pulsz 45/5/1000, separado de GAMETIME Pulsz 0. WowVegas 1 en Sweepstake/GAMETIME. Buckets advertiser: 1:0/0/0, 3:96/6/618, 6:53/2/468, 9:59/4/317.34, 12:92/4/487.99, 15:177/8/1808.67, 18:245/10/1225, 21:136/6/1030. Bucket21 teams 134/6/1030."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -4357,9 +4357,9 @@
           0.0
         ],
         "BASHER AGENCY": [
-          3,
+          26,
           0,
-          0.0,
+          10.0,
           0.0
         ],
         "CARDCRUSH": [
@@ -4527,9 +4527,9 @@
           0.0
         ],
         "LavishLuck Sweepstakes Casino": [
+          23,
           0,
-          0,
-          0.0,
+          10.0,
           0.0
         ],
         "Spin Grande": [
