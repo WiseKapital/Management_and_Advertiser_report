@@ -45,8 +45,8 @@
       "signups": 858,
       "ftd": 40,
       "revenue": 5955.0,
-      "budget": 855,
-      "profit": 5100.0
+      "budget": 990,
+      "profit": 4965.0
     },
     "inhouse_totals": {
       "signups": 0,
@@ -72,7 +72,7 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-21 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21. LavishLuck Sweepstakes Casino corregido a 45/1/150: advertiser filas suman 858/40/5955 y cuadran con teams 858/40/5955. Total de la tabla dice 855/40/5945, 3 signups y 10 revenue menos que la suma fila por fila. Budget 855, profit filas 5100. Teams: SOCIAL 493/246/3/480/-13, MEDIA 990/493/29/4610/3620, EMAIL 633/119/8/865/232, TOTAL 2116/858/40/5955/3839. Inhouse 0/0/0 signups/ftd/revenue, budget 135 NeonSweeps, profit -135; MEDIA budget 990 = advertiser budget 855 + inhouse 135. Verticales advertiser: Casino 59/0/0, Sweepstake 799/40/5955, Others 0/0/0. Catalogo 66 marcas. pulsz exacto: Sweepstake/PULSZ/pulsz 45/5/1000, separado de GAMETIME Pulsz 0. WowVegas 1 en Sweepstake/GAMETIME. Buckets advertiser: 1:0/0/0, 3:96/6/618, 6:53/2/468, 9:59/4/317.34, 12:92/4/487.99, 15:177/8/1808.67, 18:245/10/1225, 21:136/6/1030. Bucket21 teams 134/6/1030."
+    "correction_note": "Dic 01-21 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21. Nueva fila Others/OTHERS/Neon 0/0/0 budget 135 en bucket 21: catalogo pasa a 67 marcas. Advertiser filas suman 858/40/5955 budget 990 profit 4965 y cuadran con teams 858/40/5955 en signups/ftd/revenue. Total de la tabla dice 858/40/5945 budget 990 profit 5090: revenue tabla 10 menos que suma fila por fila y profit tabla no sale de 5945-990. Teams: SOCIAL 493/246/3/480/-13, MEDIA 990/493/29/4610/3620, EMAIL 633/119/8/865/232, TOTAL 2116/858/40/5955/3839. MEDIA budget 990 ahora iguala advertiser budget 990 con Neon incluido. Inhouse sigue 0/0/0 signups/ftd/revenue, budget 135 NeonSweeps, profit -135, aparte del Neon advertiser 135. Verticales advertiser: Casino 59/0/0, Sweepstake 799/40/5955, Others 0/0/0. LavishLuck Sweepstakes Casino 45/1/150. pulsz exacto: Sweepstake/PULSZ/pulsz 45/5/1000, separado de GAMETIME Pulsz 0. WowVegas 1 en Sweepstake/GAMETIME. Buckets advertiser: 1:0/0/0, 3:96/6/618, 6:53/2/468, 9:59/4/317.34, 12:92/4/487.99, 15:177/8/1808.67, 18:245/10/1225, 21:136/6/1030. Bucket21 teams 134/6/1030."
   },
   "teams_kpi": {
     "EMAIL": {
@@ -452,6 +452,11 @@
         "vertical": "Sweepstake",
         "advertiser": "GAMETIME DIGITAL",
         "brand": "WiseSpin"
+      },
+      {
+        "vertical": "Others",
+        "advertiser": "OTHERS",
+        "brand": "Neon"
       }
     ],
     "inhouse_brands": [
@@ -997,6 +1002,12 @@
           0.0
         ],
         "WiseSpin": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "Neon": [
           0,
           0,
           0.0,
@@ -1549,6 +1560,12 @@
           0,
           0.0,
           0.0
+        ],
+        "Neon": [
+          0,
+          0,
+          0.0,
+          0.0
         ]
       },
       "inhouse": {
@@ -2093,6 +2110,12 @@
           0.0
         ],
         "WiseSpin": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "Neon": [
           0,
           0,
           0.0,
@@ -2645,6 +2668,12 @@
           0,
           0.0,
           0.0
+        ],
+        "Neon": [
+          0,
+          0,
+          0.0,
+          0.0
         ]
       },
       "inhouse": {
@@ -3189,6 +3218,12 @@
           0.0
         ],
         "WiseSpin": [
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "Neon": [
           0,
           0,
           0.0,
@@ -3741,6 +3776,12 @@
           0,
           0.0,
           0.0
+        ],
+        "Neon": [
+          0,
+          0,
+          0.0,
+          0.0
         ]
       },
       "inhouse": {
@@ -4289,6 +4330,12 @@
           1,
           0.0,
           0.0
+        ],
+        "Neon": [
+          0,
+          0,
+          0.0,
+          0.0
         ]
       },
       "inhouse": {
@@ -4408,7 +4455,7 @@
           0,
           0,
           0.0,
-          0.0
+          135.0
         ],
         "SPLASH": [
           0,
@@ -4837,6 +4884,12 @@
           0,
           0.0,
           0.0
+        ],
+        "Neon": [
+          0,
+          0,
+          0.0,
+          135.0
         ]
       },
       "inhouse": {
