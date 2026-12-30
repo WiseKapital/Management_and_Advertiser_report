@@ -4,49 +4,49 @@
     "year": 2026,
     "month_key": "2026-12",
     "date_from": "2026-12-01",
-    "date_to": "2026-12-30",
+    "date_to": "2026-12-28",
     "days_in_month": 31,
-    "days_elapsed": 30,
+    "days_elapsed": 28,
     "is_month_closed": false,
     "format": "[BUDGET, SIGNUPS, FTD, REVENUE] - BUCKETS 3 EN 3 - 1,3,6,9,12,15,18,21,24,27,30",
-    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 96/6/618. Bucket 6 (Dec 4-6, 3 dias): 53/2/468. Bucket 9 (Dec 7-9, 3 dias): 59/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 92/4/487.99. Bucket 15 (Dec 13-15, 3 dias): 177/8/1808.67. Bucket 18 (Dec 16-18, 3 dias): 235/10/1225. Bucket 21 (Dec 19-21, 3 dias): 113/6/1020. Bucket 24 (Dec 22-24, 3 dias): 96/2/468. Bucket 27 (Dec 25-27, 3 dias): 94/5/774. Bucket 30 (Dec 28-30, 3 dias): 134/4/458.",
-    "bucket_rule": "Bucket label = ultimo dia del bucket. ESTANDAR 3 EN 3 desde 1: bucket 1 Dec 1 (1 dia), bucket 3 Dec 2-3 (2 dias), bucket 6 Dec 4-6 (3 dias), bucket 9 Dec 7-9 (3 dias), bucket 12 Dec 10-12 (3 dias), bucket 15 Dec 13-15 (3 dias), bucket 18 Dec 16-18 (3 dias), bucket 21 Dec 19-21 (3 dias), bucket 24 Dec 22-24 (3 dias), bucket 27 Dec 25-27 (3 dias), bucket 30 Dec 28-30 (3 dias) fechado 2026-12-30 = date_to. Siguiente: 31.",
+    "aggregation": "Bucket 1 (Dec 1, 1 dia): 0/0/0. Bucket 3 (Dec 2-3, 2 dias): 96/6/618. Bucket 6 (Dec 4-6, 3 dias): 53/2/468. Bucket 9 (Dec 7-9, 3 dias): 59/4/317.34. Bucket 12 (Dec 10-12, 3 dias): 92/4/487.99. Bucket 15 (Dec 13-15, 3 dias): 177/8/1808.67. Bucket 18 (Dec 16-18, 3 dias): 245/10/1225. Bucket 21 (Dec 19-21, 3 dias): 113/6/1020. Bucket 24 (Dec 22-24, 3 dias): 98/2/468. Bucket 27 (Dec 25-27, 3 dias): 102/5/774. Bucket 28 (Dec 28, 1 dia, fecha 28=date_to): 34/2/258.",
+    "bucket_rule": "Bucket label = ultimo dia del bucket. ESTANDAR 3 EN 3 desde 1: bucket 1 Dec 1 (1 dia), bucket 3 Dec 2-3 (2 dias), bucket 6 Dec 4-6 (3 dias), bucket 9 Dec 7-9 (3 dias), bucket 12 Dec 10-12 (3 dias), bucket 15 Dec 13-15 (3 dias), bucket 18 Dec 16-18 (3 dias), bucket 21 Dec 19-21 (3 dias), bucket 24 Dec 22-24 (3 dias), bucket 27 Dec 25-27 (3 dias), bucket 28 Dec 28 (1 dia, corte parcial del bucket 30) fechado 2026-12-28 = date_to. Siguiente: 30.",
     "teams_actual": {
       "SOCIAL": {
-        "budget": 1053,
-        "signups": 346,
+        "budget": 923,
+        "signups": 311,
         "ftd": 3,
         "rev": 480,
-        "profit": -573
+        "profit": -443
       },
       "MEDIA": {
-        "budget": 1147,
-        "signups": 629,
-        "ftd": 38,
-        "rev": 6160,
-        "profit": 5013
+        "budget": 1140,
+        "signups": 564,
+        "ftd": 36,
+        "rev": 5960,
+        "profit": 4820
       },
       "EMAIL": {
-        "budget": 904,
-        "signups": 174,
+        "budget": 844,
+        "signups": 172,
         "ftd": 10,
         "rev": 1015,
-        "profit": 111
+        "profit": 172
       },
       "TOTAL": {
-        "budget": 3104,
-        "signups": 1149,
-        "ftd": 51,
-        "rev": 7655,
-        "profit": 4551
+        "budget": 2907,
+        "signups": 1047,
+        "ftd": 49,
+        "rev": 7455,
+        "profit": 4549
       }
     },
     "advertiser_totals": {
-      "signups": 1149,
-      "ftd": 51,
-      "revenue": 7645,
-      "budget": 1492,
-      "profit": 6153
+      "signups": 1069,
+      "ftd": 49,
+      "revenue": 7445.0,
+      "budget": 1485,
+      "profit": 5960.0
     },
     "inhouse_totals": {
       "signups": 0,
@@ -57,14 +57,14 @@
     },
     "vertical_totals": {
       "Casino": {
-        "signups": 63,
+        "signups": 61,
         "ftd": 0,
         "revenue": 0
       },
       "Sweepstake": {
-        "signups": 1086,
-        "ftd": 51,
-        "revenue": 7645
+        "signups": 1008,
+        "ftd": 49,
+        "revenue": 7445.0
       },
       "Others": {
         "signups": 0,
@@ -72,36 +72,36 @@
         "revenue": 0
       }
     },
-    "correction_note": "Dic 01-30 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21,24,27,30. Nueva marca Sweepstake/Spree/spree 54/3/450, catalogo 69 marcas, con Spree/spree en cero en todos los buckets anteriores incluido bucket 1. Big Pirates en tabla 254/8/1200 ajustado a 240/8/1200 para que filas sumen total 1149 y cuadren con teams. Casinio en tabla revenue 430 profit 440, se deja revenue 440 para cuadrar total 7645. luckybunny_direct baja a 19/1/150, megabonanza baja a 60/1/200, Rolla 19/1/125. Advertiser suma 1149/51/7645 budget 1492 profit 6153. Teams suman 1149/51/7655: SOCIAL 1053/346/3/480/-573, MEDIA 1147/629/38/6160/5013, EMAIL 904/174/10/1015/111. Gap revenue -10 por Rolla 125 vs 135 en teams. Inhouse 0/0/0 budget 355 NeonSweeps profit -355."
+    "correction_note": "Dic 01-28 ESTANDAR 3 EN 3: buckets 1,3,6,9,12,15,18,21,24,27,28 parcial. Delta Dec 24-28 repartido 1/3/1 dias: Dec 24 advertiser 34/1/258, bucket27 102/5/774, bucket28 34/2/258; bucket24 total Dec 22-24 queda 98/2/468. Nueva marca Casino/BASHER AGENCY/5Bet 2/0/0, catalogo 68 marcas. LavishLuck Sweepstakes Casino 30/1/140. Advertiser filas suman 1069/49/7445 budget 1485 profit 5960. Total de la tabla dice 1054/49/7445/1485/5960: 15 signups menos que la suma fila por fila. Teams suman 1047/49/7455: SOCIAL 923/311/3/480/-443, MEDIA 1140/564/36/5960/4820, EMAIL 844/172/10/1015/172, TOTAL 2907/1047/49/7455/4549. EMAIL profit pasado 172, aritmetico 1015-844=171. Gap advertiser filas vs teams: signups +22, revenue -10, FTD cuadra 49. Neon Others/OTHERS 0/0/0 budget 355. GAMETIME Pulsz 0/0/0 budget 125, separado de pulsz Sweepstake/PULSZ 70/6/1200. WowVegas 2 en Sweepstake/GAMETIME. Inhouse 0/0/0 signups/ftd/revenue, budget 355 NeonSweeps, profit -355, aparte del Neon advertiser. Verticales advertiser: Casino 61/0/0, Sweepstake 1008/49/7445, Others 0/0/0. Buckets advertiser: 1:0/0/0, 3:96/6/618, 6:53/2/468, 9:59/4/317.34, 12:92/4/487.99, 15:177/8/1808.67, 18:245/10/1225, 21:113/6/1020, 24:98/2/468, 27:102/5/774, 28:34/2/258."
   },
   "teams_kpi": {
     "EMAIL": {
-      "budget": 934,
+      "budget": 934.0,
       "signups": 450,
       "users": 40,
-      "revenue": 4400,
-      "profit": 3466
+      "revenue": 4400.0,
+      "profit": 3466.0
     },
     "MEDIA": {
-      "budget": 5500,
+      "budget": 5500.0,
       "signups": 1000,
       "users": 250,
-      "revenue": 16500,
-      "profit": 11000
+      "revenue": 16500.0,
+      "profit": 11000.0
     },
     "SOCIAL": {
-      "budget": 1500,
+      "budget": 1500.0,
       "signups": 214,
       "users": 45,
-      "revenue": 5200,
-      "profit": 3700
+      "revenue": 5200.0,
+      "profit": 3700.0
     },
     "Grand total": {
-      "budget": 7934,
+      "budget": 7934.0,
       "signups": 1664,
       "users": 335,
-      "revenue": 26100,
-      "profit": 18166
+      "revenue": 26100.0,
+      "profit": 18166.0
     }
   },
   "catalogs": {
@@ -120,8 +120,7 @@
       "LUCKY_BUNNY_DIRECT",
       "OTHERS",
       "SPLASH",
-      "SWEEPDREAMS",
-      "Spree"
+      "SWEEPDREAMS"
     ],
     "advertiser_report_catalog": [
       {
@@ -458,17 +457,8 @@
         "vertical": "Others",
         "advertiser": "OTHERS",
         "brand": "Neon"
-      },
-      {
-        "vertical": "Casino",
-        "advertiser": "BASHER AGENCY",
-        "brand": "5Bet"
-      },
-      {
-        "vertical": "Sweepstake",
-        "advertiser": "Spree",
-        "brand": "spree"
       }
+      , {"vertical": "Casino", "advertiser": "BASHER AGENCY", "brand": "5Bet"}
     ],
     "inhouse_brands": [
       "ImperialSweeps",
@@ -496,566 +486,549 @@
           0,
           0,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           0,
           0,
           0,
-          0
+          0.0
         ],
         "EMAIL": [
           0,
           0,
           0,
-          0
+          0.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BASHER AGENCY": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CARDCRUSH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MegaBonanza D": [
           0,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "spinblitz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CardCrush": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -1068,566 +1041,549 @@
           99,
           31,
           1,
-          75
+          75.0
         ],
         "MEDIA": [
           89,
           51,
           3,
-          305
+          305.0
         ],
         "EMAIL": [
           136,
           24,
           2,
-          238
+          238.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BASHER AGENCY": [
           4,
           1,
-          70,
-          0
+          70.0,
+          0.0
         ],
         "CARDCRUSH": [
           20,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "CHANCED": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           47,
           3,
-          298,
-          0
+          298.0,
+          0.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           5,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          14
+          0.0,
+          14.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MegaBonanza D": [
           0,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "spinblitz": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           3,
           1,
-          70,
-          0
+          70.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           20,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Chanced": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           6,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           15,
           1,
-          88,
-          0
+          88.0,
+          0.0
         ],
         "CardCrush": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           13,
           1,
-          60,
-          0
+          60.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           5,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          14
+          0.0,
+          14.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -1640,566 +1596,549 @@
           72,
           23,
           0,
-          75
+          75.0
         ],
         "MEDIA": [
           82,
           23,
           1,
-          305
+          305.0
         ],
         "EMAIL": [
           75,
           11,
           1,
-          88
+          88.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BASHER AGENCY": [
           2,
           0,
-          70,
-          0
+          70.0,
+          0.0
         ],
         "CARDCRUSH": [
           10,
           0,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "CHANCED": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           25,
           2,
-          298,
-          0
+          298.0,
+          0.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MegaBonanza D": [
           0,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "spinblitz": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           2,
           0,
-          70,
-          0
+          70.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           10,
           0,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Chanced": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           3,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           10,
           1,
-          88,
-          0
+          88.0,
+          0.0
         ],
         "CardCrush": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           9,
           0,
-          60,
-          0
+          60.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -2212,13 +2151,13 @@
           27,
           21,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           160,
           29,
           2,
-          200
+          200.0
         ],
         "EMAIL": [
           60,
@@ -2231,547 +2170,530 @@
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BASHER AGENCY": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CARDCRUSH": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           6,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           33,
           3,
           217.34,
-          80
+          80.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           0,
           0,
-          0,
-          80
+          0.0,
+          80.0
         ],
         "MegaBonanza D": [
           0,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "spinblitz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           -1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           1,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Punt": [
           5,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           2,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           17,
           2,
           117.34,
-          0
+          0.0
         ],
         "CardCrush": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           8,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          80
+          0.0,
+          80.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           0,
           0,
-          0,
-          80
+          0.0,
+          80.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -2784,13 +2706,13 @@
           51,
           31,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           0,
           52,
           3,
-          400
+          400.0
         ],
         "EMAIL": [
           91,
@@ -2803,547 +2725,530 @@
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           3,
           2,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "BASHER AGENCY": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CARDCRUSH": [
           7,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           2,
           0,
-          50,
-          0
+          50.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           44,
           1,
           137.99,
-          0
+          0.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           30,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MegaBonanza D": [
           0,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           1,
           1,
           133.33,
-          0
+          0.0
         ],
         "spinblitz": [
           1,
           1,
           66.67,
-          0
+          0.0
         ],
         "mcluck": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           7,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           0,
           0,
-          50,
-          0
+          50.0,
+          0.0
         ],
         "Punt": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           1,
           0,
-          50,
-          0
+          50.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           15,
           1,
           87.99,
-          0
+          0.0
         ],
         "CardCrush": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           15,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           30,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -3356,13 +3261,13 @@
           67,
           40,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           -26,
           125,
           8,
-          1750
+          1750.0
         ],
         "EMAIL": [
           91,
@@ -3375,547 +3280,530 @@
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           14,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           4,
           1,
-          400,
-          0
+          400.0,
+          0.0
         ],
         "BASHER AGENCY": [
           5,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "CARDCRUSH": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           60,
           0,
           58.67,
-          -25
+          -25.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           41,
           2,
-          350,
-          0
+          350.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           35,
           4,
-          800,
-          -80
+          800.0,
+          -80.0
         ],
         "MegaBonanza D": [
           11,
           1,
-          200,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          200.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           8,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           2,
           1,
           266.67,
-          0
+          0.0
         ],
         "spinblitz": [
           2,
           0,
           133.33,
-          0
+          0.0
         ],
         "mcluck": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          75
+          0.0,
+          75.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           8,
           0,
           58.67,
-          0
+          0.0
         ],
         "CardCrush": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           5,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           5,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           21,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           1,
           0,
-          0,
-          55
+          0.0,
+          55.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           10,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           5,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          -80
+          0.0,
+          -80.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           41,
           2,
-          350,
-          0
+          350.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           1,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "megabonanza": [
           11,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "FieryPlay Casino": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           35,
           4,
-          800,
-          -80
+          800.0,
+          -80.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -3928,566 +3816,549 @@
           58,
           38,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           400,
           152,
           9,
-          1100
+          1100.0
         ],
         "EMAIL": [
           89,
           24,
           1,
-          125
+          125.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           28,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           11,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "BASHER AGENCY": [
-          4,
+          14,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CARDCRUSH": [
           22,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           41,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          225
+          0.0,
+          225.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           49,
           5,
-          375,
-          165
+          375.0,
+          165.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           51,
           2,
-          300,
-          0
+          300.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           7,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "MegaBonanza D": [
           18,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           19,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           3,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "spinblitz": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
+          10,
           0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           22,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           19,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Punt": [
           22,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          225
+          0.0,
+          225.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           5,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CardCrush": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           7,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           3,
           1,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           15,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           0,
           0,
-          0,
-          165
+          0.0,
+          165.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           4,
           1,
-          125,
-          0
+          125.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           1,
-          100,
-          0
+          100.0,
+          0.0
         ],
         "Sweet Sweep": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           51,
           2,
-          300,
-          0
+          300.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           18,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           9,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           5,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           7,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          7
+          0.0,
+          7.0
         ],
         "High5Casino": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           1,
           1,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          0
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -4500,566 +4371,549 @@
           119,
           62,
           2,
-          330
+          330.0
         ],
         "MEDIA": [
           285,
           61,
           3,
-          550
+          550.0
         ],
         "EMAIL": [
           91,
           11,
           1,
-          150
+          150.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           14,
           3,
-          600,
-          0
+          600.0,
+          0.0
         ],
         "BASHER AGENCY": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CARDCRUSH": [
           10,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CHANCED": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          150
+          0.0,
+          150.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           22,
           2,
-          270,
-          0
+          270.0,
+          0.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          135
+          0.0,
+          135.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
           46,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MegaBonanza D": [
           18,
           0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           4,
           3,
-          600,
-          0
+          600.0,
+          0.0
         ],
         "spinblitz": [
           7,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "mcluck": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           10,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Chanced": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          150
+          0.0,
+          150.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           5,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CardCrush": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           4,
           1,
-          120,
-          0
+          120.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           7,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "luckybunny_direct": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
           46,
           1,
-          150,
-          0
+          150.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           3,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           18,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "FieryPlay Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          135
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          135.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
     },
     {
@@ -5072,1711 +4926,569 @@
           131,
           14,
           0,
-          0
+          0.0
         ],
         "MEDIA": [
           30,
           32,
           2,
-          430
+          430.0
         ],
         "EMAIL": [
           90,
           25,
           0,
-          30
+          30.0
         ]
       },
       "advertisers": {
         "ACEBET": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "AFF 66": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ALL IN AFFILIATES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "B2S": [
           9,
           0,
-          40,
-          0
+          40.0,
+          0.0
         ],
         "BASHER AGENCY": [
           6,
           0,
-          8,
-          0
+          8.0,
+          0.0
         ],
         "CARDCRUSH": [
           12,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "CHANCED": [
           19,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "COINSROYALE": [
           0,
           0,
-          0,
-          30
+          0.0,
+          30.0
         ],
         "ESKHOL_REAL_LONES": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "GAMETIME DIGITAL": [
           12,
           0,
-          0,
-          25
+          0.0,
+          25.0
         ],
         "IMPACT": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LUCKY_BUNNY_DIRECT": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "OTHERS": [
           0,
           0,
-          0,
-          44
+          0.0,
+          44.0
         ],
         "SPLASH": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SWEEPDREAMS": [
-          20,
+          22,
           0,
-          60,
-          0
+          60.0,
+          0.0
         ],
         "KIICKR": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PULSZ": [
           9,
           0,
-          40,
-          0
+          40.0,
+          0.0
         ],
         "MegaBonanza D": [
           7,
           1,
-          120,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
+          120.0,
+          0.0
         ]
       },
       "advertiser_report": {
         "Acebet": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "7Bit Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Ice Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casino Smartlink": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rivo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Smash Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Cazimbo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sixty6": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "SweepJungle": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "hellomillions": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "spinblitz": [
           8,
           0,
-          40,
-          0
+          40.0,
+          0.0
         ],
         "mcluck": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "playfame": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Fortuneplay": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck Sweepstakes Casino": [
           6,
           0,
-          8,
-          0
+          8.0,
+          0.0
         ],
         "Spin Grande": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "cardcrush_direct": [
           12,
           1,
-          200,
-          0
+          200.0,
+          0.0
         ],
         "Chanced": [
           6,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Punt": [
           13,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CoinsRoyale": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Coins Royale sweeps": [
           0,
           0,
-          0,
-          30
+          0.0,
+          30.0
         ],
         "LoneStar sweepstake casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Real Prize(Eskhol)": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolling Riches": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Lucky.Me": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Casinio": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CardCrush": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LavishLuck": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "The Boss": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Crown Coins Email": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "PolyCasino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "CrashMania": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyBunny": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "RoxyMoxy": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Mega Spinz": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Hello Million": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "ChipNWin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Baba": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spinblitz SEO": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "LuckyZino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Rolla": [
           4,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Richsweeps": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sweet Sweep": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Spree": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WowVegas": [
           1,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "TitanTreasure": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Pulsz": [
           0,
           0,
-          0,
-          25
+          0.0,
+          25.0
         ],
         "luckybunny_direct": [
           2,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "splashcoins": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Big Pirates": [
-          20,
+          22,
           0,
-          60,
-          0
+          60.0,
+          0.0
         ],
         "Zonko": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "MOLOTOV": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Freecash": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Borrowell": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Sesame Care": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Luckyvibe": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "megabonanza": [
           7,
           1,
-          120,
-          0
+          120.0,
+          0.0
         ],
         "FieryPlay Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Slota": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Jackpotgo": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "pulsz": [
           9,
           0,
-          40,
-          0
+          40.0,
+          0.0
         ],
         "BetRiot": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "High5Casino": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "WiseSpin": [
           0,
           0,
-          0,
-          0
+          0.0,
+          0.0
         ],
         "Neon": [
           0,
           0,
-          0,
-          44
-        ],
-        "5Bet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
+          0.0,
+          44.0
         ]
+        , "5Bet": [0, 0, 0.0, 0.0]
       },
       "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
+        "ImperialSweeps": 0.0,
+        "Sweepzkings": 0.0,
+        "Pirates LP": 0.0,
+        "Royalzclub sweeps": 0.0,
+        "Wannnasee USA LP": 0.0,
+        "Spin2Win  sweeps LP": 0.0,
+        "SuperSlotz sweeps": 0.0,
+        "WinningEmpire CA/NZ": 0.0,
+        "Winning4Fun Spins": 0.0,
+        "Bonusclubs": 0.0,
+        "NeonSweeps": 0.0,
+        "Wannasweep": 0.0
       }
-    },
-    {
+    }
+    , {
       "date": "2026-12-27",
       "date_range": "Dec 25-27",
       "bucket_end": 27,
       "days_in_bucket": 3,
-      "teams": {
-        "SOCIAL": [
-          224,
-          38,
-          0,
-          0
-        ],
-        "MEDIA": [
-          90,
-          29,
-          4,
-          690
-        ],
-        "EMAIL": [
-          91,
-          21,
-          1,
-          90
-        ]
-      },
-      "advertisers": {
-        "ACEBET": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "AFF 66": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "ALL IN AFFILIATES": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "B2S": [
-          8,
-          1,
-          120,
-          0
-        ],
-        "BASHER AGENCY": [
-          1,
-          0,
-          -6,
-          0
-        ],
-        "CARDCRUSH": [
-          8,
-          0,
-          0,
-          0
-        ],
-        "CHANCED": [
-          4,
-          0,
-          0,
-          0
-        ],
-        "COINSROYALE": [
-          0,
-          0,
-          0,
-          90
-        ],
-        "ESKHOL_REAL_LONES": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "GAMETIME DIGITAL": [
-          16,
-          0,
-          0,
-          75
-        ],
-        "IMPACT": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LUCKY_BUNNY_DIRECT": [
-          6,
-          0,
-          0,
-          0
-        ],
-        "OTHERS": [
-          0,
-          0,
-          0,
-          132
-        ],
-        "SPLASH": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "SWEEPDREAMS": [
-          27,
-          2,
-          180,
-          0
-        ],
-        "KIICKR": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "PULSZ": [
-          12,
-          1,
-          120,
-          0
-        ],
-        "MegaBonanza D": [
-          12,
-          1,
-          360,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      "advertiser_report": {
-        "Acebet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "7Bit Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Ice Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Casino Smartlink": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rivo": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Smash Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Cazimbo": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sixty6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "SweepJungle": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "hellomillions": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "spinblitz": [
-          7,
-          1,
-          120,
-          0
-        ],
-        "mcluck": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "playfame": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Fortuneplay": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LavishLuck Sweepstakes Casino": [
-          0,
-          0,
-          -6,
-          0
-        ],
-        "Spin Grande": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sweet Sweeps": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "cardcrush_direct": [
-          8,
-          0,
-          0,
-          0
-        ],
-        "Chanced": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "Punt": [
-          3,
-          0,
-          0,
-          0
-        ],
-        "CoinsRoyale": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Coins Royale sweeps": [
-          0,
-          0,
-          0,
-          90
-        ],
-        "LoneStar sweepstake casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Real Prize(Eskhol)": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rolling Riches": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Lucky.Me": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Casinio": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "CardCrush": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "Pulsz SEO": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LavishLuck": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "The Boss": [
-          4,
-          0,
-          0,
-          0
-        ],
-        "Crown Coins Email": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "PolyCasino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "CrashMania": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LuckyBunny": [
-          7,
-          0,
-          0,
-          0
-        ],
-        "RoxyMoxy": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Mega Spinz": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Hello Million": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "ChipNWin": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Baba": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Spinblitz SEO": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LuckyZino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rolla": [
-          2,
-          0,
-          0,
-          0
-        ],
-        "Richsweeps": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sweet Sweep": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "WowVegas": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "TitanTreasure": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Pulsz": [
-          0,
-          0,
-          0,
-          75
-        ],
-        "luckybunny_direct": [
-          6,
-          0,
-          0,
-          0
-        ],
-        "splashcoins": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Big Pirates": [
-          27,
-          2,
-          180,
-          0
-        ],
-        "Zonko": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "MOLOTOV": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Freecash": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Borrowell": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sesame Care": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Luckyvibe": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "megabonanza": [
-          12,
-          1,
-          360,
-          0
-        ],
-        "FieryPlay Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Slota": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Jackpotgo": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "pulsz": [
-          12,
-          1,
-          120,
-          0
-        ],
-        "BetRiot": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "High5Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "WiseSpin": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Neon": [
-          0,
-          0,
-          0,
-          132
-        ],
-        "5Bet": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "spree": [
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "date_range": "Dec 28-30",
-      "bucket_end": 30,
-      "days_in_bucket": 3,
-      "teams": {
-        "SOCIAL": [
-          205,
-          48,
-          0,
-          0
-        ],
-        "MEDIA": [
-          37,
-          75,
-          3,
-          430
-        ],
-        "EMAIL": [
-          90,
-          9,
-          1,
-          30
-        ]
-      },
-      "advertisers": {
-        "ACEBET": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "AFF 66": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "ALL IN AFFILIATES": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "B2S": [
-          12,
-          1,
-          240,
-          0
-        ],
-        "BASHER AGENCY": [
-          8,
-          0,
-          -2,
-          7
-        ],
-        "CARDCRUSH": [
-          8,
-          0,
-          0,
-          0
-        ],
-        "CHANCED": [
-          24,
-          1,
-          150,
-          0
-        ],
-        "COINSROYALE": [
-          0,
-          0,
-          0,
-          30
-        ],
-        "ESKHOL_REAL_LONES": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "GAMETIME DIGITAL": [
-          26,
-          1,
-          0,
-          25
-        ],
-        "IMPACT": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LUCKY_BUNNY_DIRECT": [
-          -5,
-          0,
-          0,
-          0
-        ],
-        "OTHERS": [
-          0,
-          0,
-          0,
-          44
-        ],
-        "SPLASH": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "SWEEPDREAMS": [
-          9,
-          0,
-          60,
-          0
-        ],
-        "KIICKR": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "PULSZ": [
-          4,
-          0,
-          40,
-          0
-        ],
-        "MegaBonanza D": [
-          -6,
-          -2,
-          -480,
-          0
-        ],
-        "Spree": [
-          54,
-          3,
-          450,
-          0
-        ]
-      },
-      "advertiser_report": {
-        "Acebet": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "7Bit Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Ice Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Casino Smartlink": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rivo": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Smash Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Cazimbo": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sixty6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "SweepJungle": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "hellomillions": [
-          6,
-          1,
-          200,
-          0
-        ],
-        "spinblitz": [
-          6,
-          0,
-          40,
-          0
-        ],
-        "mcluck": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "playfame": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Fortuneplay": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LavishLuck Sweepstakes Casino": [
-          5,
-          0,
-          -2,
-          0
-        ],
-        "Spin Grande": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sweet Sweeps": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "cardcrush_direct": [
-          8,
-          0,
-          0,
-          0
-        ],
-        "Chanced": [
-          4,
-          1,
-          150,
-          0
-        ],
-        "Punt": [
-          20,
-          0,
-          0,
-          0
-        ],
-        "CoinsRoyale": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Coins Royale sweeps": [
-          0,
-          0,
-          0,
-          30
-        ],
-        "LoneStar sweepstake casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Real Prize(Eskhol)": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rolling Riches": [
-          10,
-          0,
-          0,
-          0
-        ],
-        "Lucky.Me": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Casinio": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "CardCrush": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Pulsz SEO": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LavishLuck": [
-          2,
-          0,
-          0,
-          0
-        ],
-        "The Boss": [
-          3,
-          1,
-          0,
-          0
-        ],
-        "Crown Coins Email": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "PolyCasino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "CrashMania": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LuckyBunny": [
-          7,
-          0,
-          0,
-          0
-        ],
-        "RoxyMoxy": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Mega Spinz": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "Hello Million": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "ChipNWin": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "Baba": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Spinblitz SEO": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "LuckyZino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Rolla": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "Richsweeps": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sweet Sweep": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Spree": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "WowVegas": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "TitanTreasure": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Pulsz": [
-          0,
-          0,
-          0,
-          25
-        ],
-        "luckybunny_direct": [
-          -5,
-          0,
-          0,
-          0
-        ],
-        "splashcoins": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Big Pirates": [
-          9,
-          0,
-          60,
-          0
-        ],
-        "Zonko": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "MOLOTOV": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Freecash": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Borrowell": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Sesame Care": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Luckyvibe": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "megabonanza": [
-          -6,
-          -2,
-          -480,
-          0
-        ],
-        "FieryPlay Casino": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Slota": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Jackpotgo": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "pulsz": [
-          4,
-          0,
-          40,
-          0
-        ],
-        "BetRiot": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "High5Casino": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "WiseSpin": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "Neon": [
-          0,
-          0,
-          0,
-          44
-        ],
-        "5Bet": [
-          3,
-          0,
-          0,
-          7
-        ],
-        "spree": [
-          54,
-          3,
-          450,
-          0
-        ]
-      },
-      "inhouse": {
-        "ImperialSweeps": 0,
-        "Sweepzkings": 0,
-        "Pirates LP": 0,
-        "Royalzclub sweeps": 0,
-        "Wannnasee USA LP": 0,
-        "Spin2Win  sweeps LP": 0,
-        "SuperSlotz sweeps": 0,
-        "WinningEmpire CA/NZ": 0,
-        "Winning4Fun Spins": 0,
-        "Bonusclubs": 0,
-        "NeonSweeps": 0,
-        "Wannasweep": 0
-      }
+      "teams": {"SOCIAL": [224, 38, 0, 0.0], "MEDIA": [90, 29, 4, 690.0], "EMAIL": [91, 21, 1, 90.0]},
+      "advertisers": {"ACEBET": [0, 0, 0.0, 0.0], "AFF 66": [0, 0, 0.0, 0.0], "ALL IN AFFILIATES": [0, 0, 0.0, 0.0], "B2S": [8, 1, 120.0, 0.0], "BASHER AGENCY": [3, 0, -6.0, 0.0], "CARDCRUSH": [8, 0, 0.0, 0.0], "CHANCED": [4, 0, 0.0, 0.0], "COINSROYALE": [0, 0, 0.0, 90.0], "ESKHOL_REAL_LONES": [0, 0, 0.0, 0.0], "GAMETIME DIGITAL": [16, 0, 0.0, 75.0], "IMPACT": [0, 0, 0.0, 0.0], "LUCKY_BUNNY_DIRECT": [6, 0, 0.0, 0.0], "OTHERS": [0, 0, 0.0, 132.0], "SPLASH": [0, 0, 0.0, 0.0], "SWEEPDREAMS": [33, 2, 180.0, 0.0], "KIICKR": [0, 0, 0.0, 0.0], "PULSZ": [12, 1, 120.0, 0.0], "MegaBonanza D": [12, 1, 360.0, 0.0]},
+      "advertiser_report": {"Acebet": [0, 0, 0.0, 0.0], "7Bit Casino": [0, 0, 0.0, 0.0], "Ice Casino": [0, 0, 0.0, 0.0], "Casino Smartlink": [0, 0, 0.0, 0.0], "Rivo": [0, 0, 0.0, 0.0], "Smash Casino": [0, 0, 0.0, 0.0], "Cazimbo": [0, 0, 0.0, 0.0], "Sixty6": [0, 0, 0.0, 0.0], "SweepJungle": [0, 0, 0.0, 0.0], "hellomillions": [1, 0, 0.0, 0.0], "spinblitz": [7, 1, 120.0, 0.0], "mcluck": [0, 0, 0.0, 0.0], "playfame": [0, 0, 0.0, 0.0], "Fortuneplay": [0, 0, 0.0, 0.0], "LavishLuck Sweepstakes Casino": [2, 0, -6.0, 0.0], "Spin Grande": [0, 0, 0.0, 0.0], "Sweet Sweeps": [0, 0, 0.0, 0.0], "cardcrush_direct": [8, 0, 0.0, 0.0], "Chanced": [1, 0, 0.0, 0.0], "Punt": [3, 0, 0.0, 0.0], "CoinsRoyale": [0, 0, 0.0, 0.0], "Coins Royale sweeps": [0, 0, 0.0, 90.0], "LoneStar sweepstake casino": [0, 0, 0.0, 0.0], "Real Prize(Eskhol)": [0, 0, 0.0, 0.0], "Rolling Riches": [0, 0, 0.0, 0.0], "Lucky.Me": [0, 0, 0.0, 0.0], "Casinio": [0, 0, 0.0, 0.0], "CardCrush": [1, 0, 0.0, 0.0], "Pulsz SEO": [0, 0, 0.0, 0.0], "LavishLuck": [1, 0, 0.0, 0.0], "The Boss": [4, 0, 0.0, 0.0], "Crown Coins Email": [0, 0, 0.0, 0.0], "PolyCasino": [0, 0, 0.0, 0.0], "CrashMania": [0, 0, 0.0, 0.0], "LuckyBunny": [7, 0, 0.0, 0.0], "RoxyMoxy": [0, 0, 0.0, 0.0], "Mega Spinz": [0, 0, 0.0, 0.0], "Hello Million": [0, 0, 0.0, 0.0], "ChipNWin": [0, 0, 0.0, 0.0], "Baba": [0, 0, 0.0, 0.0], "Spinblitz SEO": [0, 0, 0.0, 0.0], "LuckyZino": [0, 0, 0.0, 0.0], "Rolla": [2, 0, 0.0, 0.0], "Richsweeps": [0, 0, 0.0, 0.0], "Sweet Sweep": [0, 0, 0.0, 0.0], "Spree": [0, 0, 0.0, 0.0], "WowVegas": [0, 0, 0.0, 0.0], "TitanTreasure": [0, 0, 0.0, 0.0], "Pulsz": [0, 0, 0.0, 75.0], "luckybunny_direct": [6, 0, 0.0, 0.0], "splashcoins": [0, 0, 0.0, 0.0], "Big Pirates": [33, 2, 180.0, 0.0], "Zonko": [0, 0, 0.0, 0.0], "MOLOTOV": [0, 0, 0.0, 0.0], "Freecash": [0, 0, 0.0, 0.0], "Borrowell": [0, 0, 0.0, 0.0], "Sesame Care": [0, 0, 0.0, 0.0], "Luckyvibe": [0, 0, 0.0, 0.0], "megabonanza": [12, 1, 360.0, 0.0], "FieryPlay Casino": [0, 0, 0.0, 0.0], "Slota": [0, 0, 0.0, 0.0], "Jackpotgo": [1, 0, 0.0, 0.0], "pulsz": [12, 1, 120.0, 0.0], "BetRiot": [0, 0, 0.0, 0.0], "High5Casino": [0, 0, 0.0, 0.0], "WiseSpin": [0, 0, 0.0, 0.0], "Neon": [0, 0, 0.0, 132.0], "5Bet": [1, 0, 0.0, 0.0]},
+      "inhouse": {"ImperialSweeps": 0.0, "Sweepzkings": 0.0, "Pirates LP": 0.0, "Royalzclub sweeps": 0.0, "Wannnasee USA LP": 0.0, "Spin2Win  sweeps LP": 0.0, "SuperSlotz sweeps": 0.0, "WinningEmpire CA/NZ": 0.0, "Winning4Fun Spins": 0.0, "Bonusclubs": 0.0, "NeonSweeps": 0.0, "Wannasweep": 0.0}
+    }, {
+      "date": "2026-12-28",
+      "date_range": "Dec 28",
+      "bucket_end": 28,
+      "days_in_bucket": 1,
+      "teams": {"SOCIAL": [75, 13, 0, 0.0], "MEDIA": [30, 10, 1, 230.0], "EMAIL": [30, 7, 1, 30.0]},
+      "advertisers": {"ACEBET": [0, 0, 0.0, 0.0], "AFF 66": [0, 0, 0.0, 0.0], "ALL IN AFFILIATES": [0, 0, 0.0, 0.0], "B2S": [3, 0, 40.0, 0.0], "BASHER AGENCY": [1, 0, -2.0, 0.0], "CARDCRUSH": [3, 0, 0.0, 0.0], "CHANCED": [2, 0, 0.0, 0.0], "COINSROYALE": [0, 0, 0.0, 30.0], "ESKHOL_REAL_LONES": [0, 0, 0.0, 0.0], "GAMETIME DIGITAL": [4, 1, 0.0, 25.0], "IMPACT": [0, 0, 0.0, 0.0], "LUCKY_BUNNY_DIRECT": [2, 0, 0.0, 0.0], "OTHERS": [0, 0, 0.0, 44.0], "SPLASH": [0, 0, 0.0, 0.0], "SWEEPDREAMS": [11, 0, 60.0, 0.0], "KIICKR": [0, 0, 0.0, 0.0], "PULSZ": [4, 0, 40.0, 0.0], "MegaBonanza D": [4, 1, 120.0, 0.0]},
+      "advertiser_report": {"Acebet": [0, 0, 0.0, 0.0], "7Bit Casino": [0, 0, 0.0, 0.0], "Ice Casino": [0, 0, 0.0, 0.0], "Casino Smartlink": [0, 0, 0.0, 0.0], "Rivo": [0, 0, 0.0, 0.0], "Smash Casino": [0, 0, 0.0, 0.0], "Cazimbo": [0, 0, 0.0, 0.0], "Sixty6": [0, 0, 0.0, 0.0], "SweepJungle": [0, 0, 0.0, 0.0], "hellomillions": [1, 0, 0.0, 0.0], "spinblitz": [2, 0, 40.0, 0.0], "mcluck": [0, 0, 0.0, 0.0], "playfame": [0, 0, 0.0, 0.0], "Fortuneplay": [0, 0, 0.0, 0.0], "LavishLuck Sweepstakes Casino": [0, 0, -2.0, 0.0], "Spin Grande": [0, 0, 0.0, 0.0], "Sweet Sweeps": [0, 0, 0.0, 0.0], "cardcrush_direct": [3, 0, 0.0, 0.0], "Chanced": [1, 0, 0.0, 0.0], "Punt": [1, 0, 0.0, 0.0], "CoinsRoyale": [0, 0, 0.0, 0.0], "Coins Royale sweeps": [0, 0, 0.0, 30.0], "LoneStar sweepstake casino": [0, 0, 0.0, 0.0], "Real Prize(Eskhol)": [0, 0, 0.0, 0.0], "Rolling Riches": [0, 0, 0.0, 0.0], "Lucky.Me": [0, 0, 0.0, 0.0], "Casinio": [0, 0, 0.0, 0.0], "CardCrush": [0, 0, 0.0, 0.0], "Pulsz SEO": [0, 0, 0.0, 0.0], "LavishLuck": [1, 0, 0.0, 0.0], "The Boss": [1, 1, 0.0, 0.0], "Crown Coins Email": [0, 0, 0.0, 0.0], "PolyCasino": [0, 0, 0.0, 0.0], "CrashMania": [0, 0, 0.0, 0.0], "LuckyBunny": [2, 0, 0.0, 0.0], "RoxyMoxy": [0, 0, 0.0, 0.0], "Mega Spinz": [0, 0, 0.0, 0.0], "Hello Million": [0, 0, 0.0, 0.0], "ChipNWin": [0, 0, 0.0, 0.0], "Baba": [0, 0, 0.0, 0.0], "Spinblitz SEO": [0, 0, 0.0, 0.0], "LuckyZino": [0, 0, 0.0, 0.0], "Rolla": [0, 0, 0.0, 0.0], "Richsweeps": [0, 0, 0.0, 0.0], "Sweet Sweep": [0, 0, 0.0, 0.0], "Spree": [0, 0, 0.0, 0.0], "WowVegas": [0, 0, 0.0, 0.0], "TitanTreasure": [0, 0, 0.0, 0.0], "Pulsz": [0, 0, 0.0, 25.0], "luckybunny_direct": [2, 0, 0.0, 0.0], "splashcoins": [0, 0, 0.0, 0.0], "Big Pirates": [11, 0, 60.0, 0.0], "Zonko": [0, 0, 0.0, 0.0], "MOLOTOV": [0, 0, 0.0, 0.0], "Freecash": [0, 0, 0.0, 0.0], "Borrowell": [0, 0, 0.0, 0.0], "Sesame Care": [0, 0, 0.0, 0.0], "Luckyvibe": [0, 0, 0.0, 0.0], "megabonanza": [4, 1, 120.0, 0.0], "FieryPlay Casino": [0, 0, 0.0, 0.0], "Slota": [0, 0, 0.0, 0.0], "Jackpotgo": [0, 0, 0.0, 0.0], "pulsz": [4, 0, 40.0, 0.0], "BetRiot": [0, 0, 0.0, 0.0], "High5Casino": [0, 0, 0.0, 0.0], "WiseSpin": [0, 0, 0.0, 0.0], "Neon": [0, 0, 0.0, 44.0], "5Bet": [1, 0, 0.0, 0.0]},
+      "inhouse": {"ImperialSweeps": 0.0, "Sweepzkings": 0.0, "Pirates LP": 0.0, "Royalzclub sweeps": 0.0, "Wannnasee USA LP": 0.0, "Spin2Win  sweeps LP": 0.0, "SuperSlotz sweeps": 0.0, "WinningEmpire CA/NZ": 0.0, "Winning4Fun Spins": 0.0, "Bonusclubs": 0.0, "NeonSweeps": 0.0, "Wannasweep": 0.0}
     }
   ]
 }
